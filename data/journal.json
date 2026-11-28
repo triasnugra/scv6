@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T09:53:28.326Z",
+  "updatedAt": "2026-11-28T17:59:23.852Z",
   "stats": {
     "totalClosed": 71,
     "wins": 1,
@@ -10,6 +10,87 @@
     "expectancyR": -0.17
   },
   "activeSignals": [
+    {
+      "id": "ARB-LONG-1795888763852",
+      "createdAt": "2026-11-28T17:59:23.852Z",
+      "symbol": "ARB",
+      "pair": "ARBUSDT",
+      "direction": "LONG",
+      "setupCode": "LIQUIDITY_SWEEP_RECLAIM",
+      "setupName": "Range Low Demand Reaction (Long)",
+      "entryLow": 0.11051,
+      "entryHigh": 0.1106,
+      "initialStopLoss": 0.11023,
+      "stopLoss": 0.11023,
+      "tp1": 0.11133,
+      "tp2": 0.11984,
+      "rr": 25.27,
+      "stopDistancePct": 0.33,
+      "tp1Hit": false,
+      "lastCheckedPrice": 0.1106,
+      "sizing": {
+        "baseEquityUsdt": 1000,
+        "riskAmountUsdt": 10,
+        "notionalSizeUsdt": 3030.3,
+        "suggestedIsolatedLeverage": "7x",
+        "executionPlan": "Entry 0.11051 - 0.1106 | SL 0.11023 (-0.33%) | TP1 0.11133 (Close 60%, geser SL ke Break-Even) | TP2 0.11984"
+      },
+      "aiNote": "Tervalidasi otomatis oleh aturan kuantitatif @eliz883 (Sweep/Fib/EMA + Orderbook Wall + Strict Gate). Set GEMINI_API_KEY di GitHub Secrets untuk narasi AI tambahan."
+    },
+    {
+      "id": "HBAR-LONG-1795888763852",
+      "createdAt": "2026-11-28T17:59:23.852Z",
+      "symbol": "HBAR",
+      "pair": "HBARUSDT",
+      "direction": "LONG",
+      "setupCode": "LIQUIDITY_SWEEP_RECLAIM",
+      "setupName": "Range Low Demand Reaction (Long)",
+      "entryLow": 0.05206,
+      "entryHigh": 0.05217,
+      "initialStopLoss": 0.05162,
+      "stopLoss": 0.05162,
+      "tp1": 0.05327,
+      "tp2": 0.05579,
+      "rr": 6.62,
+      "stopDistancePct": 1.05,
+      "tp1Hit": false,
+      "lastCheckedPrice": 0.05217,
+      "sizing": {
+        "baseEquityUsdt": 1000,
+        "riskAmountUsdt": 10,
+        "notionalSizeUsdt": 952.38,
+        "suggestedIsolatedLeverage": "2x",
+        "executionPlan": "Entry 0.05206 - 0.05217 | SL 0.05162 (-1.05%) | TP1 0.05327 (Close 60%, geser SL ke Break-Even) | TP2 0.05579"
+      },
+      "aiNote": "Tervalidasi otomatis oleh aturan kuantitatif @eliz883 (Sweep/Fib/EMA + Orderbook Wall + Strict Gate). Set GEMINI_API_KEY di GitHub Secrets untuk narasi AI tambahan."
+    },
+    {
+      "id": "PEPE-LONG-1795888763852",
+      "createdAt": "2026-11-28T17:59:23.852Z",
+      "symbol": "PEPE",
+      "pair": "PEPEUSDT",
+      "direction": "LONG",
+      "setupCode": "LIQUIDITY_SWEEP_RECLAIM",
+      "setupName": "Range Low Demand Reaction (Long)",
+      "entryLow": 0.00000338,
+      "entryHigh": 0.00000339,
+      "initialStopLoss": 0.00000336,
+      "stopLoss": 0.00000336,
+      "tp1": 0.00000345,
+      "tp2": 0.00000366,
+      "rr": 9.52,
+      "stopDistancePct": 0.83,
+      "tp1Hit": false,
+      "lastCheckedPrice": 0.00000339,
+      "sizing": {
+        "baseEquityUsdt": 1000,
+        "riskAmountUsdt": 10,
+        "notionalSizeUsdt": 1204.82,
+        "suggestedIsolatedLeverage": "3x",
+        "executionPlan": "Entry 0.00000338 - 0.00000339 | SL 0.00000336 (-0.83%) | TP1 0.00000345 (Close 60%, geser SL ke Break-Even) | TP2 0.00000366"
+      },
+      "aiNote": "Tervalidasi otomatis oleh aturan kuantitatif @eliz883 (Sweep/Fib/EMA + Orderbook Wall + Strict Gate). Set GEMINI_API_KEY di GitHub Secrets untuk narasi AI tambahan."
+    },
     {
       "id": "TRB-LONG-1795859608326",
       "createdAt": "2026-11-28T09:53:28.326Z",
@@ -27,7 +108,7 @@
       "rr": 4.56,
       "stopDistancePct": 1.69,
       "tp1Hit": false,
-      "lastCheckedPrice": 12.93,
+      "lastCheckedPrice": 12.89,
       "sizing": {
         "baseEquityUsdt": 1000,
         "riskAmountUsdt": 10,

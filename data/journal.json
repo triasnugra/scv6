@@ -1,39 +1,39 @@
 {
-  "updatedAt": "2026-11-28T23:36:23.637Z",
+  "updatedAt": "2026-11-29T03:56:36.408Z",
   "stats": {
-    "totalClosed": 72,
+    "totalClosed": 73,
     "wins": 1,
     "breakevenOrPartial": 27,
-    "losses": 44,
-    "winRatePct": 38.9,
-    "netRMultiple": -12.92,
-    "expectancyR": -0.18
+    "losses": 45,
+    "winRatePct": 38.4,
+    "netRMultiple": -13.92,
+    "expectancyR": -0.19
   },
   "activeSignals": [
     {
-      "id": "SUI-LONG-1795908983637",
-      "createdAt": "2026-11-28T23:36:23.637Z",
+      "id": "SUI-LONG-1795924596408",
+      "createdAt": "2026-11-29T03:56:36.408Z",
       "symbol": "SUI",
       "pair": "SUIUSDT",
       "direction": "LONG",
       "setupCode": "LIQUIDITY_SWEEP_RECLAIM",
       "setupName": "Range Low Demand Reaction (Long)",
-      "entryLow": 0.65423,
-      "entryHigh": 0.6552,
-      "initialStopLoss": 0.65132,
-      "stopLoss": 0.65132,
-      "tp1": 0.66296,
+      "entryLow": 0.64993,
+      "entryHigh": 0.6509,
+      "initialStopLoss": 0.64703,
+      "stopLoss": 0.64703,
+      "tp1": 0.65864,
       "tp2": 0.69102,
-      "rr": 9.24,
+      "rr": 10.36,
       "stopDistancePct": 0.59,
       "tp1Hit": false,
-      "lastCheckedPrice": 0.6552,
+      "lastCheckedPrice": 0.6509,
       "sizing": {
         "baseEquityUsdt": 1000,
         "riskAmountUsdt": 10,
         "notionalSizeUsdt": 1694.92,
         "suggestedIsolatedLeverage": "4x",
-        "executionPlan": "Entry 0.65423 - 0.6552 | SL 0.65132 (-0.59%) | TP1 0.66296 (Close 60%, geser SL ke Break-Even) | TP2 0.69102"
+        "executionPlan": "Entry 0.64993 - 0.6509 | SL 0.64703 (-0.59%) | TP1 0.65864 (Close 60%, geser SL ke Break-Even) | TP2 0.69102"
       },
       "aiNote": "Tervalidasi otomatis oleh aturan kuantitatif @eliz883 (Sweep/Fib/EMA + Orderbook Wall + Strict Gate). Set GEMINI_API_KEY di GitHub Secrets untuk narasi AI tambahan."
     },
@@ -54,7 +54,7 @@
       "rr": 3.79,
       "stopDistancePct": 1.77,
       "tp1Hit": false,
-      "lastCheckedPrice": 12.95,
+      "lastCheckedPrice": 12.9,
       "sizing": {
         "baseEquityUsdt": 1000,
         "riskAmountUsdt": 10,
@@ -81,7 +81,7 @@
       "rr": 3.52,
       "stopDistancePct": 2.34,
       "tp1Hit": false,
-      "lastCheckedPrice": 0.00000338,
+      "lastCheckedPrice": 0.00000335,
       "sizing": {
         "baseEquityUsdt": 1000,
         "riskAmountUsdt": 10,
@@ -108,7 +108,7 @@
       "rr": 25.27,
       "stopDistancePct": 0.33,
       "tp1Hit": true,
-      "lastCheckedPrice": 0.1116,
+      "lastCheckedPrice": 0.1114,
       "sizing": {
         "baseEquityUsdt": 1000,
         "riskAmountUsdt": 10,
@@ -135,7 +135,7 @@
       "rr": 6.62,
       "stopDistancePct": 1.05,
       "tp1Hit": false,
-      "lastCheckedPrice": 0.05236,
+      "lastCheckedPrice": 0.05167,
       "sizing": {
         "baseEquityUsdt": 1000,
         "riskAmountUsdt": 10,
@@ -147,6 +147,37 @@
     }
   ],
   "closedSignals": [
+    {
+      "id": "SUI-LONG-1795908983637",
+      "createdAt": "2026-11-28T23:36:23.637Z",
+      "symbol": "SUI",
+      "pair": "SUIUSDT",
+      "direction": "LONG",
+      "setupCode": "LIQUIDITY_SWEEP_RECLAIM",
+      "setupName": "Range Low Demand Reaction (Long)",
+      "entryLow": 0.65423,
+      "entryHigh": 0.6552,
+      "initialStopLoss": 0.65132,
+      "stopLoss": 0.65132,
+      "tp1": 0.66296,
+      "tp2": 0.69102,
+      "rr": 9.24,
+      "stopDistancePct": 0.59,
+      "tp1Hit": false,
+      "lastCheckedPrice": 0.6552,
+      "sizing": {
+        "baseEquityUsdt": 1000,
+        "riskAmountUsdt": 10,
+        "notionalSizeUsdt": 1694.92,
+        "suggestedIsolatedLeverage": "4x",
+        "executionPlan": "Entry 0.65423 - 0.6552 | SL 0.65132 (-0.59%) | TP1 0.66296 (Close 60%, geser SL ke Break-Even) | TP2 0.69102"
+      },
+      "aiNote": "Tervalidasi otomatis oleh aturan kuantitatif @eliz883 (Sweep/Fib/EMA + Orderbook Wall + Strict Gate). Set GEMINI_API_KEY di GitHub Secrets untuk narasi AI tambahan.",
+      "status": "STOPPED_OUT",
+      "closedAt": "2026-11-29T03:56:36.408Z",
+      "exitPrice": 0.65132,
+      "realizedR": -1
+    },
     {
       "id": "TRB-LONG-1795859608326",
       "createdAt": "2026-11-28T09:53:28.326Z",

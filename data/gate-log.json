@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-04T09:56:01.264Z",
+  "updatedAt": "2026-12-04T18:49:58.193Z",
   "logs": [
     {
-      "timestamp": "2026-12-04T09:56:01.257Z",
+      "timestamp": "2026-12-04T18:49:58.168Z",
       "symbol": "BTC",
-      "price": 50601.13,
-      "setup": "LIQUIDITY_SWEEP_RECLAIM",
-      "direction": "LONG",
-      "status": "REJECTED_BY_GATE",
+      "price": 49698.97,
+      "setup": "NONE",
+      "direction": "WAIT",
+      "status": "WAIT_NO_TRIGGER",
       "reasons": [
-        "STOP TOO TIGHT: Jarak SL 0.16% terlalu rapat (< 0.25%), rawan terkena noise & fee bursa."
+        "Belum ada Trigger Sweep/Flip/Fib 0.75 terkonfirmasi. @eliz883: Jangan menebak pasar, tunggu harga menjemput level."
       ]
     },
     {
-      "timestamp": "2026-12-04T09:56:01.257Z",
+      "timestamp": "2026-12-04T18:49:58.168Z",
       "symbol": "ETH",
-      "price": 1546.55,
+      "price": 1549.21,
       "setup": "NONE",
       "direction": "WAIT",
       "status": "WAIT_NO_TRIGGER",
@@ -24,20 +24,20 @@
       ]
     },
     {
-      "timestamp": "2026-12-04T09:56:01.258Z",
+      "timestamp": "2026-12-04T18:49:58.188Z",
       "symbol": "SOL",
-      "price": 66.58,
-      "setup": "NONE",
-      "direction": "WAIT",
-      "status": "WAIT_NO_TRIGGER",
+      "price": 63.13,
+      "setup": "LIQUIDITY_SWEEP_RECLAIM",
+      "direction": "LONG",
+      "status": "APPROVED_TRIGGER",
       "reasons": [
-        "Belum ada Trigger Sweep/Flip/Fib 0.75 terkonfirmasi. @eliz883: Jangan menebak pasar, tunggu harga menjemput level."
+        "Semua kriteria Trigger, Invalidation ketat, R:R, & Likuiditas @eliz883 terpenuhi."
       ]
     },
     {
-      "timestamp": "2026-12-04T09:56:01.258Z",
+      "timestamp": "2026-12-04T18:49:58.189Z",
       "symbol": "PEPE",
-      "price": 0.00000322,
+      "price": 0.00000316,
       "setup": "NONE",
       "direction": "WAIT",
       "status": "WAIT_NO_TRIGGER",
@@ -46,9 +46,9 @@
       ]
     },
     {
-      "timestamp": "2026-12-04T09:56:01.258Z",
+      "timestamp": "2026-12-04T18:49:58.189Z",
       "symbol": "INJ",
-      "price": 6.164,
+      "price": 6.03,
       "setup": "NONE",
       "direction": "WAIT",
       "status": "WAIT_NO_TRIGGER",
@@ -57,9 +57,9 @@
       ]
     },
     {
-      "timestamp": "2026-12-04T09:56:01.259Z",
+      "timestamp": "2026-12-04T18:49:58.189Z",
       "symbol": "LTC",
-      "price": 39.27,
+      "price": 38.38,
       "setup": "LIQUIDITY_SWEEP_RECLAIM",
       "direction": "LONG",
       "status": "APPROVED_TRIGGER",
@@ -68,9 +68,9 @@
       ]
     },
     {
-      "timestamp": "2026-12-04T09:56:01.259Z",
+      "timestamp": "2026-12-04T18:49:58.189Z",
       "symbol": "TRB",
-      "price": 12.44,
+      "price": 12.42,
       "setup": "LIQUIDITY_SWEEP_RECLAIM",
       "direction": "LONG",
       "status": "APPROVED_TRIGGER",
@@ -79,31 +79,31 @@
       ]
     },
     {
-      "timestamp": "2026-12-04T09:56:01.259Z",
+      "timestamp": "2026-12-04T18:49:58.190Z",
       "symbol": "HBAR",
-      "price": 0.04819,
-      "setup": "NONE",
-      "direction": "WAIT",
-      "status": "WAIT_NO_TRIGGER",
+      "price": 0.04703,
+      "setup": "LIQUIDITY_SWEEP_RECLAIM",
+      "direction": "LONG",
+      "status": "APPROVED_TRIGGER",
       "reasons": [
-        "Belum ada Trigger Sweep/Flip/Fib 0.75 terkonfirmasi. @eliz883: Jangan menebak pasar, tunggu harga menjemput level."
+        "Semua kriteria Trigger, Invalidation ketat, R:R, & Likuiditas @eliz883 terpenuhi."
       ]
     },
     {
-      "timestamp": "2026-12-04T09:56:01.259Z",
+      "timestamp": "2026-12-04T18:49:58.190Z",
       "symbol": "ARB",
-      "price": 0.1169,
-      "setup": "NONE",
-      "direction": "WAIT",
-      "status": "WAIT_NO_TRIGGER",
+      "price": 0.1217,
+      "setup": "DEVIATION_REJECTION_SHORT",
+      "direction": "SHORT",
+      "status": "APPROVED_TRIGGER",
       "reasons": [
-        "Belum ada Trigger Sweep/Flip/Fib 0.75 terkonfirmasi. @eliz883: Jangan menebak pasar, tunggu harga menjemput level."
+        "Semua kriteria Trigger, Invalidation ketat, R:R, & Likuiditas @eliz883 terpenuhi."
       ]
     },
     {
-      "timestamp": "2026-12-04T09:56:01.260Z",
+      "timestamp": "2026-12-04T18:49:58.190Z",
       "symbol": "SUI",
-      "price": 0.6298,
+      "price": 0.6127,
       "setup": "NONE",
       "direction": "WAIT",
       "status": "WAIT_NO_TRIGGER",

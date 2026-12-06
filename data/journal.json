@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T08:13:51.621Z",
+  "updatedAt": "2026-12-06T17:14:23.561Z",
   "stats": {
     "totalClosed": 88,
     "wins": 3,
@@ -9,7 +9,62 @@
     "netRMultiple": 10.75,
     "expectancyR": 0.12
   },
-  "activeSignals": [],
+  "activeSignals": [
+    {
+      "id": "HBAR-SHORT-1796577263562",
+      "createdAt": "2026-12-06T17:14:23.562Z",
+      "symbol": "HBAR",
+      "pair": "HBARUSDT",
+      "direction": "SHORT",
+      "setupCode": "DEVIATION_REJECTION_SHORT",
+      "setupName": "Supply Wall Rejection (Short)",
+      "entryLow": 0.0519,
+      "entryHigh": 0.05203,
+      "initialStopLoss": 0.05244,
+      "stopLoss": 0.05244,
+      "tp1": 0.05082,
+      "tp2": 0.0397,
+      "rr": 22.66,
+      "stopDistancePct": 1.04,
+      "tp1Hit": false,
+      "lastCheckedPrice": 0.0519,
+      "sizing": {
+        "baseEquityUsdt": 1000,
+        "riskAmountUsdt": 10,
+        "notionalSizeUsdt": 961.54,
+        "suggestedIsolatedLeverage": "2x",
+        "executionPlan": "Entry 0.0519 - 0.05203 | SL 0.05244 (-1.04%) | TP1 0.05082 (Close 60%, geser SL ke Break-Even) | TP2 0.0397"
+      },
+      "aiNote": "Tervalidasi otomatis oleh aturan kuantitatif @eliz883 (Sweep/Fib/EMA + Orderbook Wall + Strict Gate). Set GEMINI_API_KEY di GitHub Secrets untuk narasi AI tambahan."
+    },
+    {
+      "id": "PEPE-SHORT-1796577263562",
+      "createdAt": "2026-12-06T17:14:23.562Z",
+      "symbol": "PEPE",
+      "pair": "PEPEUSDT",
+      "direction": "SHORT",
+      "setupCode": "DEVIATION_REJECTION_SHORT",
+      "setupName": "Range High Deviation & Reject (Short)",
+      "entryLow": 0.00000356,
+      "entryHigh": 0.00000359,
+      "initialStopLoss": 0.00000368,
+      "stopLoss": 0.00000368,
+      "tp1": 0.00000333,
+      "tp2": 0.00000252,
+      "rr": 8.93,
+      "stopDistancePct": 3.28,
+      "tp1Hit": false,
+      "lastCheckedPrice": 0.00000356,
+      "sizing": {
+        "baseEquityUsdt": 1000,
+        "riskAmountUsdt": 10,
+        "notionalSizeUsdt": 304.88,
+        "suggestedIsolatedLeverage": "2x",
+        "executionPlan": "Entry 0.00000356 - 0.00000359 | SL 0.00000368 (-3.28%) | TP1 0.00000333 (Close 60%, geser SL ke Break-Even) | TP2 0.00000252"
+      },
+      "aiNote": "Tervalidasi otomatis oleh aturan kuantitatif @eliz883 (Sweep/Fib/EMA + Orderbook Wall + Strict Gate). Set GEMINI_API_KEY di GitHub Secrets untuk narasi AI tambahan."
+    }
+  ],
   "closedSignals": [
     {
       "id": "SOL-LONG-1796495963141",

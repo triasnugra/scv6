@@ -1,54 +1,54 @@
 {
-  "updatedAt": "2026-12-06T00:35:07.148Z",
+  "updatedAt": "2026-12-06T08:13:51.621Z",
   "logs": [
     {
-      "timestamp": "2026-12-06T00:35:07.144Z",
+      "timestamp": "2026-12-06T08:13:51.409Z",
       "symbol": "BTC",
-      "price": 43257.74,
-      "setup": "LIQUIDITY_SWEEP_RECLAIM",
-      "direction": "LONG",
+      "price": 43901.76,
+      "setup": "NONE",
+      "direction": "WAIT",
+      "status": "WAIT_NO_TRIGGER",
+      "reasons": [
+        "Belum ada Trigger Sweep/Flip/Fib 0.75 terkonfirmasi. @eliz883: Jangan menebak pasar, tunggu harga menjemput level."
+      ]
+    },
+    {
+      "timestamp": "2026-12-06T08:13:51.409Z",
+      "symbol": "ETH",
+      "price": 1397.7,
+      "setup": "NONE",
+      "direction": "WAIT",
+      "status": "WAIT_NO_TRIGGER",
+      "reasons": [
+        "Belum ada Trigger Sweep/Flip/Fib 0.75 terkonfirmasi. @eliz883: Jangan menebak pasar, tunggu harga menjemput level."
+      ]
+    },
+    {
+      "timestamp": "2026-12-06T08:13:51.409Z",
+      "symbol": "SOL",
+      "price": 59.08,
+      "setup": "NONE",
+      "direction": "WAIT",
+      "status": "WAIT_NO_TRIGGER",
+      "reasons": [
+        "Belum ada Trigger Sweep/Flip/Fib 0.75 terkonfirmasi. @eliz883: Jangan menebak pasar, tunggu harga menjemput level."
+      ]
+    },
+    {
+      "timestamp": "2026-12-06T08:13:51.618Z",
+      "symbol": "PEPE",
+      "price": 0.00000316,
+      "setup": "DEVIATION_REJECTION_SHORT",
+      "direction": "SHORT",
       "status": "REJECTED_BY_GATE",
       "reasons": [
-        "STOP TOO TIGHT: Jarak SL 0.17% terlalu rapat (< 0.25%), rawan terkena noise & fee bursa."
+        "ZONE EXHAUSTED: Level sudah diuji 5x (batas maksimal @eliz883 adalah 2x pantulan)."
       ]
     },
     {
-      "timestamp": "2026-12-06T00:35:07.144Z",
-      "symbol": "ETH",
-      "price": 1340.08,
-      "setup": "NONE",
-      "direction": "WAIT",
-      "status": "WAIT_NO_TRIGGER",
-      "reasons": [
-        "Belum ada Trigger Sweep/Flip/Fib 0.75 terkonfirmasi. @eliz883: Jangan menebak pasar, tunggu harga menjemput level."
-      ]
-    },
-    {
-      "timestamp": "2026-12-06T00:35:07.144Z",
-      "symbol": "SOL",
-      "price": 57.48,
-      "setup": "NONE",
-      "direction": "WAIT",
-      "status": "WAIT_NO_TRIGGER",
-      "reasons": [
-        "Belum ada Trigger Sweep/Flip/Fib 0.75 terkonfirmasi. @eliz883: Jangan menebak pasar, tunggu harga menjemput level."
-      ]
-    },
-    {
-      "timestamp": "2026-12-06T00:35:07.144Z",
-      "symbol": "PEPE",
-      "price": 0.00000302,
-      "setup": "NONE",
-      "direction": "WAIT",
-      "status": "WAIT_NO_TRIGGER",
-      "reasons": [
-        "Belum ada Trigger Sweep/Flip/Fib 0.75 terkonfirmasi. @eliz883: Jangan menebak pasar, tunggu harga menjemput level."
-      ]
-    },
-    {
-      "timestamp": "2026-12-06T00:35:07.145Z",
+      "timestamp": "2026-12-06T08:13:51.618Z",
       "symbol": "INJ",
-      "price": 4.917,
+      "price": 5.041,
       "setup": "NONE",
       "direction": "WAIT",
       "status": "WAIT_NO_TRIGGER",
@@ -57,9 +57,9 @@
       ]
     },
     {
-      "timestamp": "2026-12-06T00:35:07.145Z",
+      "timestamp": "2026-12-06T08:13:51.618Z",
       "symbol": "LTC",
-      "price": 32.56,
+      "price": 32.66,
       "setup": "LIQUIDITY_SWEEP_RECLAIM",
       "direction": "LONG",
       "status": "REJECTED_BY_GATE",
@@ -68,9 +68,9 @@
       ]
     },
     {
-      "timestamp": "2026-12-06T00:35:07.145Z",
+      "timestamp": "2026-12-06T08:13:51.619Z",
       "symbol": "TRB",
-      "price": 10.85,
+      "price": 10.8,
       "setup": "NONE",
       "direction": "WAIT",
       "status": "WAIT_NO_TRIGGER",
@@ -79,9 +79,9 @@
       ]
     },
     {
-      "timestamp": "2026-12-06T00:35:07.145Z",
+      "timestamp": "2026-12-06T08:13:51.619Z",
       "symbol": "HBAR",
-      "price": 0.05476,
+      "price": 0.04854,
       "setup": "NONE",
       "direction": "WAIT",
       "status": "WAIT_NO_TRIGGER",
@@ -90,9 +90,9 @@
       ]
     },
     {
-      "timestamp": "2026-12-06T00:35:07.145Z",
+      "timestamp": "2026-12-06T08:13:51.619Z",
       "symbol": "ARB",
-      "price": 0.1038,
+      "price": 0.1011,
       "setup": "NONE",
       "direction": "WAIT",
       "status": "WAIT_NO_TRIGGER",
@@ -101,9 +101,9 @@
       ]
     },
     {
-      "timestamp": "2026-12-06T00:35:07.146Z",
+      "timestamp": "2026-12-06T08:13:51.619Z",
       "symbol": "SUI",
-      "price": 0.5675,
+      "price": 0.5704,
       "setup": "NONE",
       "direction": "WAIT",
       "status": "WAIT_NO_TRIGGER",

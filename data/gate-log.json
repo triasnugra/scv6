@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-09T02:10:46.821Z",
+  "updatedAt": "2026-12-09T14:54:21.462Z",
   "logs": [
     {
-      "timestamp": "2026-12-09T02:10:46.784Z",
+      "timestamp": "2026-12-09T14:54:21.360Z",
       "symbol": "BTC",
-      "price": 47577.64,
+      "price": 50694.87,
       "setup": "NONE",
       "direction": "WAIT",
       "status": "WAIT_NO_TRIGGER",
@@ -13,20 +13,20 @@
       ]
     },
     {
-      "timestamp": "2026-12-09T02:10:46.817Z",
+      "timestamp": "2026-12-09T14:54:21.360Z",
       "symbol": "ETH",
-      "price": 1431.16,
-      "setup": "LIQUIDITY_SWEEP_RECLAIM",
-      "direction": "LONG",
-      "status": "REJECTED_BY_GATE",
+      "price": 1523.18,
+      "setup": "NONE",
+      "direction": "WAIT",
+      "status": "WAIT_NO_TRIGGER",
       "reasons": [
-        "STOP TOO TIGHT: Jarak SL 0.19% terlalu rapat (< 0.25%), rawan terkena noise & fee bursa."
+        "Belum ada Trigger Sweep/Flip/Fib 0.75 terkonfirmasi. @eliz883: Jangan menebak pasar, tunggu harga menjemput level."
       ]
     },
     {
-      "timestamp": "2026-12-09T02:10:46.817Z",
+      "timestamp": "2026-12-09T14:54:21.360Z",
       "symbol": "SOL",
-      "price": 59.84,
+      "price": 63.21,
       "setup": "NONE",
       "direction": "WAIT",
       "status": "WAIT_NO_TRIGGER",
@@ -35,42 +35,42 @@
       ]
     },
     {
-      "timestamp": "2026-12-09T02:10:46.817Z",
+      "timestamp": "2026-12-09T14:54:21.360Z",
       "symbol": "PEPE",
-      "price": 0.00000372,
-      "setup": "NONE",
-      "direction": "WAIT",
-      "status": "WAIT_NO_TRIGGER",
-      "reasons": [
-        "Belum ada Trigger Sweep/Flip/Fib 0.75 terkonfirmasi. @eliz883: Jangan menebak pasar, tunggu harga menjemput level."
-      ]
-    },
-    {
-      "timestamp": "2026-12-09T02:10:46.817Z",
-      "symbol": "INJ",
-      "price": 5.086,
-      "setup": "NONE",
-      "direction": "WAIT",
-      "status": "WAIT_NO_TRIGGER",
-      "reasons": [
-        "Belum ada Trigger Sweep/Flip/Fib 0.75 terkonfirmasi. @eliz883: Jangan menebak pasar, tunggu harga menjemput level."
-      ]
-    },
-    {
-      "timestamp": "2026-12-09T02:10:46.818Z",
-      "symbol": "LTC",
-      "price": 34.7,
-      "setup": "LIQUIDITY_SWEEP_RECLAIM",
+      "price": 0.00000373,
+      "setup": "EMA_FLIP_SQUEEZE",
       "direction": "LONG",
-      "status": "REJECTED_BY_GATE",
+      "status": "APPROVED_TRIGGER",
       "reasons": [
-        "ZONE EXHAUSTED: Level sudah diuji 4x (batas maksimal @eliz883 adalah 2x pantulan)."
+        "Semua kriteria Trigger, Invalidation ketat, R:R, & Likuiditas @eliz883 terpenuhi."
       ]
     },
     {
-      "timestamp": "2026-12-09T02:10:46.818Z",
+      "timestamp": "2026-12-09T14:54:21.361Z",
+      "symbol": "INJ",
+      "price": 5.247,
+      "setup": "EMA_FLIP_SQUEEZE",
+      "direction": "LONG",
+      "status": "APPROVED_TRIGGER",
+      "reasons": [
+        "Semua kriteria Trigger, Invalidation ketat, R:R, & Likuiditas @eliz883 terpenuhi."
+      ]
+    },
+    {
+      "timestamp": "2026-12-09T14:54:21.361Z",
+      "symbol": "LTC",
+      "price": 36.63,
+      "setup": "NONE",
+      "direction": "WAIT",
+      "status": "WAIT_NO_TRIGGER",
+      "reasons": [
+        "Belum ada Trigger Sweep/Flip/Fib 0.75 terkonfirmasi. @eliz883: Jangan menebak pasar, tunggu harga menjemput level."
+      ]
+    },
+    {
+      "timestamp": "2026-12-09T14:54:21.459Z",
       "symbol": "TRB",
-      "price": 12.2,
+      "price": 12.36,
       "setup": "DEVIATION_REJECTION_SHORT",
       "direction": "SHORT",
       "status": "APPROVED_TRIGGER",
@@ -79,31 +79,32 @@
       ]
     },
     {
-      "timestamp": "2026-12-09T02:10:46.818Z",
+      "timestamp": "2026-12-09T14:54:21.460Z",
       "symbol": "HBAR",
-      "price": 0.04785,
-      "setup": "LIQUIDITY_SWEEP_RECLAIM",
-      "direction": "LONG",
-      "status": "APPROVED_TRIGGER",
+      "price": 0.0491,
+      "setup": "NONE",
+      "direction": "WAIT",
+      "status": "WAIT_NO_TRIGGER",
       "reasons": [
-        "Semua kriteria Trigger, Invalidation ketat, R:R, & Likuiditas @eliz883 terpenuhi."
+        "Belum ada Trigger Sweep/Flip/Fib 0.75 terkonfirmasi. @eliz883: Jangan menebak pasar, tunggu harga menjemput level."
       ]
     },
     {
-      "timestamp": "2026-12-09T02:10:46.818Z",
+      "timestamp": "2026-12-09T14:54:21.460Z",
       "symbol": "ARB",
-      "price": 0.1032,
-      "setup": "LIQUIDITY_SWEEP_RECLAIM",
+      "price": 0.1047,
+      "setup": "ELIZ_FIB_075_BOUNCE",
       "direction": "LONG",
-      "status": "APPROVED_TRIGGER",
+      "status": "REJECTED_BY_GATE",
       "reasons": [
-        "Semua kriteria Trigger, Invalidation ketat, R:R, & Likuiditas @eliz883 terpenuhi."
+        "STOP TOO WIDE: Jarak SL 3.96% melebihi batas scalping maksimal 3.5%.",
+        "LOW R:R: Risk-Reward 0.21R di bawah standar minimum 1.8R."
       ]
     },
     {
-      "timestamp": "2026-12-09T02:10:46.819Z",
+      "timestamp": "2026-12-09T14:54:21.460Z",
       "symbol": "SUI",
-      "price": 0.5891,
+      "price": 0.6138,
       "setup": "NONE",
       "direction": "WAIT",
       "status": "WAIT_NO_TRIGGER",

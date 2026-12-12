@@ -1,21 +1,22 @@
 {
-  "updatedAt": "2026-12-12T04:12:41.956Z",
+  "updatedAt": "2026-12-12T19:44:11.060Z",
   "logs": [
     {
-      "timestamp": "2026-12-12T04:12:41.667Z",
+      "timestamp": "2026-12-12T19:44:11.053Z",
       "symbol": "BTC",
-      "price": 47486.41,
-      "setup": "NONE",
-      "direction": "WAIT",
-      "status": "WAIT_NO_TRIGGER",
+      "price": 47769.99,
+      "setup": "DEVIATION_REJECTION_SHORT",
+      "direction": "SHORT",
+      "status": "REJECTED_BY_GATE",
       "reasons": [
-        "Belum ada Trigger Sweep/Flip/Fib 0.75 terkonfirmasi. @eliz883: Jangan menebak pasar, tunggu harga menjemput level."
+        "ZONE EXHAUSTED: Level sudah diuji 3x (batas maksimal @eliz883 adalah 2x pantulan).",
+        "STOP TOO TIGHT: Jarak SL 0.15% terlalu rapat (< 0.25%), rawan terkena noise & fee bursa."
       ]
     },
     {
-      "timestamp": "2026-12-12T04:12:41.667Z",
+      "timestamp": "2026-12-12T19:44:11.053Z",
       "symbol": "ETH",
-      "price": 1458.46,
+      "price": 1463.09,
       "setup": "NONE",
       "direction": "WAIT",
       "status": "WAIT_NO_TRIGGER",
@@ -24,9 +25,9 @@
       ]
     },
     {
-      "timestamp": "2026-12-12T04:12:41.667Z",
+      "timestamp": "2026-12-12T19:44:11.053Z",
       "symbol": "SOL",
-      "price": 57.77,
+      "price": 57.55,
       "setup": "NONE",
       "direction": "WAIT",
       "status": "WAIT_NO_TRIGGER",
@@ -35,9 +36,9 @@
       ]
     },
     {
-      "timestamp": "2026-12-12T04:12:41.668Z",
+      "timestamp": "2026-12-12T19:44:11.054Z",
       "symbol": "PEPE",
-      "price": 0.00000364,
+      "price": 0.00000354,
       "setup": "NONE",
       "direction": "WAIT",
       "status": "WAIT_NO_TRIGGER",
@@ -46,9 +47,9 @@
       ]
     },
     {
-      "timestamp": "2026-12-12T04:12:41.951Z",
+      "timestamp": "2026-12-12T19:44:11.054Z",
       "symbol": "INJ",
-      "price": 4.959,
+      "price": 4.861,
       "setup": "ELIZ_FIB_075_BOUNCE",
       "direction": "LONG",
       "status": "APPROVED_TRIGGER",
@@ -57,31 +58,31 @@
       ]
     },
     {
-      "timestamp": "2026-12-12T04:12:41.952Z",
+      "timestamp": "2026-12-12T19:44:11.054Z",
       "symbol": "LTC",
-      "price": 37.82,
-      "setup": "NONE",
-      "direction": "WAIT",
-      "status": "WAIT_NO_TRIGGER",
-      "reasons": [
-        "Belum ada Trigger Sweep/Flip/Fib 0.75 terkonfirmasi. @eliz883: Jangan menebak pasar, tunggu harga menjemput level."
-      ]
-    },
-    {
-      "timestamp": "2026-12-12T04:12:41.952Z",
-      "symbol": "TRB",
-      "price": 12.05,
-      "setup": "ELIZ_FIB_075_BOUNCE",
-      "direction": "LONG",
+      "price": 39.87,
+      "setup": "DEVIATION_REJECTION_SHORT",
+      "direction": "SHORT",
       "status": "APPROVED_TRIGGER",
       "reasons": [
         "Semua kriteria Trigger, Invalidation ketat, R:R, & Likuiditas @eliz883 terpenuhi."
       ]
     },
     {
-      "timestamp": "2026-12-12T04:12:41.952Z",
+      "timestamp": "2026-12-12T19:44:11.054Z",
+      "symbol": "TRB",
+      "price": 11.95,
+      "setup": "LIQUIDITY_SWEEP_RECLAIM",
+      "direction": "LONG",
+      "status": "REJECTED_BY_GATE",
+      "reasons": [
+        "MID-RANGE BLOCK: Harga berada di 47.2% range (No-Man's Land). Tidak ada keunggulan R:R."
+      ]
+    },
+    {
+      "timestamp": "2026-12-12T19:44:11.055Z",
       "symbol": "HBAR",
-      "price": 0.04737,
+      "price": 0.04694,
       "setup": "NONE",
       "direction": "WAIT",
       "status": "WAIT_NO_TRIGGER",
@@ -90,9 +91,9 @@
       ]
     },
     {
-      "timestamp": "2026-12-12T04:12:41.953Z",
+      "timestamp": "2026-12-12T19:44:11.055Z",
       "symbol": "ARB",
-      "price": 0.102,
+      "price": 0.0979,
       "setup": "NONE",
       "direction": "WAIT",
       "status": "WAIT_NO_TRIGGER",
@@ -101,9 +102,9 @@
       ]
     },
     {
-      "timestamp": "2026-12-12T04:12:41.953Z",
+      "timestamp": "2026-12-12T19:44:11.055Z",
       "symbol": "SUI",
-      "price": 0.5843,
+      "price": 0.5793,
       "setup": "NONE",
       "direction": "WAIT",
       "status": "WAIT_NO_TRIGGER",

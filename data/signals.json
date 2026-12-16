@@ -1,12 +1,12 @@
 {
   "engine": "ELIZ-SCALP // HYDRO ENGINE v1.0",
   "methodology": "@eliz883 Liquidity Sweeps, Triggers, Custom Fibs (0.25/0.5/0.75) & Orderbook Confluence",
-  "lastUpdatedUtc": "2026-12-15T10:36:50.853Z",
+  "lastUpdatedUtc": "2026-12-16T04:52:11.066Z",
   "marketRegime": {
-    "btcPrice": 45281.22,
-    "btcRangeHigh": 51100.24,
+    "btcPrice": 44958.34,
+    "btcRangeHigh": 48823.55,
     "btcRangeLow": 43675,
-    "btcRelativePos": 0.216,
+    "btcRelativePos": 0.249,
     "regime": "BEARISH_PRESSURE",
     "altcoinBias": "SHORT_SCALP_FAVORED"
   },
@@ -20,44 +20,44 @@
       "symbol": "BTC",
       "pair": "BTCUSDT",
       "category": "MAJOR",
-      "price": 45281.22,
-      "timestamp": "2026-12-15T10:36:50.829Z",
+      "price": 44958.34,
+      "timestamp": "2026-12-16T04:52:10.546Z",
       "structure": {
-        "range1hHigh": 48210.84,
+        "range1hHigh": 47666.65,
         "range1hLow": 43675,
-        "relativePosition": 0.277,
+        "relativePosition": 0.289,
         "inNoTradeMidRange": false,
         "mondayHigh": 48031.87,
         "mondayLow": 45055,
-        "fib075": 44808.96,
-        "fib0786": 44645.67,
-        "ema20_1h": 45429.2,
-        "ema50_1h": 46333.6,
+        "fib075": 44672.91,
+        "fib0786": 44529.21,
+        "ema20_1h": 45048.31,
+        "ema50_1h": 45675.72,
         "supportTaps": 1,
-        "resistanceTaps": 8
+        "resistanceTaps": 3
       },
       "liquidity": {
         "primaryExchange": "BINANCE",
         "bidWall": {
-          "price": 45281.21,
-          "usd": 56800,
-          "strength": 15.2
+          "price": 44954.03,
+          "usd": 105847,
+          "strength": 21.1
         },
         "askWall": {
-          "price": 45283.85,
-          "usd": 27761,
-          "strength": 8.2
+          "price": 44958.35,
+          "usd": 106955,
+          "strength": 18
         },
-        "imbalanceRatio": 1.13,
+        "imbalanceRatio": 0.83,
         "fundingRatePct": 0,
         "openInterestUsd": 0,
-        "volumeSpike15m": 0.62,
+        "volumeSpike15m": 0.32,
         "venuesActive": {
           "bybit": false,
           "binance": true,
           "hyperliquid": true,
-          "hlFundingRate": 0.0000125,
-          "hlOpenInterestUsd": 2080642644.73092
+          "hlFundingRate": 0.0000082785,
+          "hlOpenInterestUsd": 1981481423.2267601
         }
       },
       "candidateSetup": null,
@@ -74,44 +74,44 @@
       "symbol": "ETH",
       "pair": "ETHUSDT",
       "category": "MAJOR",
-      "price": 1385.16,
-      "timestamp": "2026-12-15T10:36:50.830Z",
+      "price": 1406.68,
+      "timestamp": "2026-12-16T04:52:10.546Z",
       "structure": {
         "range1hHigh": 1490.31,
         "range1hLow": 1351.2,
-        "relativePosition": 0.166,
-        "inNoTradeMidRange": false,
+        "relativePosition": 0.372,
+        "inNoTradeMidRange": true,
         "mondayHigh": 1490.31,
         "mondayLow": 1366.64,
         "fib075": 1385.98,
         "fib0786": 1380.97,
-        "ema20_1h": 1397.17,
-        "ema50_1h": 1427.44,
+        "ema20_1h": 1397.15,
+        "ema50_1h": 1411.62,
         "supportTaps": 1,
-        "resistanceTaps": 5
+        "resistanceTaps": 4
       },
       "liquidity": {
         "primaryExchange": "BINANCE",
         "bidWall": {
-          "price": 1384.82,
-          "usd": 103946,
-          "strength": 8.6
+          "price": 1406.23,
+          "usd": 105342,
+          "strength": 12.4
         },
         "askWall": {
-          "price": 1385.7,
-          "usd": 108234,
-          "strength": 8.9
+          "price": 1407.08,
+          "usd": 127365,
+          "strength": 9
         },
-        "imbalanceRatio": 1,
+        "imbalanceRatio": 0.63,
         "fundingRatePct": 0,
         "openInterestUsd": 0,
-        "volumeSpike15m": 0.95,
+        "volumeSpike15m": 0.5,
         "venuesActive": {
           "bybit": false,
           "binance": true,
           "hyperliquid": true,
-          "hlFundingRate": 0.000005405,
-          "hlOpenInterestUsd": 1055285633.8322997
+          "hlFundingRate": 0.0000125,
+          "hlOpenInterestUsd": 1082260575.9141405
         }
       },
       "candidateSetup": null,
@@ -128,44 +128,44 @@
       "symbol": "SOL",
       "pair": "SOLUSDT",
       "category": "MAJOR",
-      "price": 55.59,
-      "timestamp": "2026-12-15T10:36:50.830Z",
+      "price": 55.87,
+      "timestamp": "2026-12-16T04:52:10.546Z",
       "structure": {
         "range1hHigh": 58.3,
         "range1hLow": 54.62,
-        "relativePosition": 0.255,
+        "relativePosition": 0.329,
         "inNoTradeMidRange": false,
         "mondayHigh": 58.3,
         "mondayLow": 54.62,
         "fib075": 55.54,
         "fib0786": 55.4075,
-        "ema20_1h": 55.8905,
-        "ema50_1h": 56.6463,
-        "supportTaps": 3,
-        "resistanceTaps": 4
+        "ema20_1h": 55.6602,
+        "ema50_1h": 56.1359,
+        "supportTaps": 5,
+        "resistanceTaps": 3
       },
       "liquidity": {
         "primaryExchange": "BINANCE",
         "bidWall": {
-          "price": 55.56,
-          "usd": 136750,
-          "strength": 4.8
+          "price": 55.82,
+          "usd": 132956,
+          "strength": 5
         },
         "askWall": {
-          "price": 55.77,
-          "usd": 219797,
-          "strength": 7.2
+          "price": 56.02,
+          "usd": 122763,
+          "strength": 4
         },
-        "imbalanceRatio": 0.96,
+        "imbalanceRatio": 0.88,
         "fundingRatePct": 0,
         "openInterestUsd": 0,
-        "volumeSpike15m": 1.1,
+        "volumeSpike15m": 0.22,
         "venuesActive": {
           "bybit": false,
           "binance": true,
           "hyperliquid": true,
-          "hlFundingRate": 0.0000088982,
-          "hlOpenInterestUsd": 245639548.16628012
+          "hlFundingRate": 0.0000125,
+          "hlOpenInterestUsd": 251919624.93099993
         }
       },
       "candidateSetup": null,
@@ -182,40 +182,40 @@
       "symbol": "PEPE",
       "pair": "PEPEUSDT",
       "category": "SCALP_FAV",
-      "price": 0.00000348,
-      "timestamp": "2026-12-15T10:36:50.830Z",
+      "price": 0.00000351,
+      "timestamp": "2026-12-16T04:52:10.546Z",
       "structure": {
         "range1hHigh": 0.00000371,
         "range1hLow": 0.00000337,
-        "relativePosition": 0.353,
-        "inNoTradeMidRange": false,
+        "relativePosition": 0.471,
+        "inNoTradeMidRange": true,
         "mondayHigh": 0.00000371,
         "mondayLow": 0.00000345,
         "fib075": 0.00000345,
         "fib0786": 0.00000344,
-        "ema20_1h": 0.0000035,
-        "ema50_1h": 0.00000355,
+        "ema20_1h": 0.00000349,
+        "ema50_1h": 0.00000352,
         "supportTaps": 1,
         "resistanceTaps": 2
       },
       "liquidity": {
         "primaryExchange": "BINANCE",
         "bidWall": {
-          "price": 0.00000336,
-          "usd": 303125,
-          "strength": 3.1
+          "price": 0.00000346,
+          "usd": 318430,
+          "strength": 2.7
         },
         "askWall": null,
-        "imbalanceRatio": 1.01,
+        "imbalanceRatio": 1.3,
         "fundingRatePct": 0,
         "openInterestUsd": 0,
-        "volumeSpike15m": 0.77,
+        "volumeSpike15m": 1.15,
         "venuesActive": {
           "bybit": false,
           "binance": true,
           "hyperliquid": true,
-          "hlFundingRate": -0.0000071912,
-          "hlOpenInterestUsd": 13217732.83054
+          "hlFundingRate": 3.917e-7,
+          "hlOpenInterestUsd": 12615822.148636
         }
       },
       "candidateSetup": null,
@@ -232,44 +232,44 @@
       "symbol": "INJ",
       "pair": "INJUSDT",
       "category": "SCALP_FAV",
-      "price": 4.826,
-      "timestamp": "2026-12-15T10:36:50.830Z",
+      "price": 4.744,
+      "timestamp": "2026-12-16T04:52:10.547Z",
       "structure": {
-        "range1hHigh": 4.973,
+        "range1hHigh": 4.96,
         "range1hLow": 4.558,
-        "relativePosition": 0.694,
-        "inNoTradeMidRange": false,
+        "relativePosition": 0.555,
+        "inNoTradeMidRange": true,
         "mondayHigh": 4.973,
         "mondayLow": 4.558,
-        "fib075": 4.6617,
-        "fib0786": 4.6468,
-        "ema20_1h": 4.7483,
-        "ema50_1h": 4.7898,
+        "fib075": 4.6585,
+        "fib0786": 4.644,
+        "ema20_1h": 4.7496,
+        "ema50_1h": 4.7702,
         "supportTaps": 2,
-        "resistanceTaps": 2
+        "resistanceTaps": 1
       },
       "liquidity": {
         "primaryExchange": "BINANCE",
         "bidWall": {
-          "price": 4.814,
-          "usd": 17837,
-          "strength": 4.4
+          "price": 4.729,
+          "usd": 40289,
+          "strength": 6
         },
         "askWall": {
-          "price": 4.831,
-          "usd": 11975,
-          "strength": 6.3
+          "price": 4.763,
+          "usd": 31078,
+          "strength": 6.2
         },
-        "imbalanceRatio": 2.17,
+        "imbalanceRatio": 1.31,
         "fundingRatePct": 0,
         "openInterestUsd": 0,
-        "volumeSpike15m": 0.74,
+        "volumeSpike15m": 0.51,
         "venuesActive": {
           "bybit": false,
           "binance": true,
           "hyperliquid": true,
-          "hlFundingRate": 0.0000061503,
-          "hlOpenInterestUsd": 2371957.83864
+          "hlFundingRate": 0.0000072582,
+          "hlOpenInterestUsd": 2397869.7148
         }
       },
       "candidateSetup": null,
@@ -286,61 +286,61 @@
       "symbol": "LTC",
       "pair": "LTCUSDT",
       "category": "SCALP_FAV",
-      "price": 38.84,
-      "timestamp": "2026-12-15T10:36:50.850Z",
+      "price": 42.71,
+      "timestamp": "2026-12-16T04:52:11.062Z",
       "structure": {
-        "range1hHigh": 40.97,
-        "range1hLow": 38.43,
-        "relativePosition": 0.063,
+        "range1hHigh": 42.89,
+        "range1hLow": 38.41,
+        "relativePosition": 0.775,
         "inNoTradeMidRange": false,
         "mondayHigh": 40.97,
         "mondayLow": 38.99,
-        "fib075": 39.065,
-        "fib0786": 38.9736,
-        "ema20_1h": 39.3525,
-        "ema50_1h": 39.4877,
-        "supportTaps": 1,
+        "fib075": 39.53,
+        "fib0786": 39.3687,
+        "ema20_1h": 40.5797,
+        "ema50_1h": 40.0136,
+        "supportTaps": 2,
         "resistanceTaps": 1
       },
       "liquidity": {
         "primaryExchange": "BINANCE",
         "bidWall": {
-          "price": 38.75,
-          "usd": 40300,
-          "strength": 7.4
+          "price": 42.66,
+          "usd": 30323,
+          "strength": 4.7
         },
         "askWall": {
-          "price": 38.89,
-          "usd": 18197,
-          "strength": 4.1
+          "price": 43,
+          "usd": 29596,
+          "strength": 5.1
         },
-        "imbalanceRatio": 1.25,
+        "imbalanceRatio": 1.09,
         "fundingRatePct": 0,
         "openInterestUsd": 0,
-        "volumeSpike15m": 1.38,
+        "volumeSpike15m": 1.09,
         "venuesActive": {
           "bybit": false,
           "binance": true,
           "hyperliquid": true,
-          "hlFundingRate": -0.0000097595,
-          "hlOpenInterestUsd": 10121612.60812
+          "hlFundingRate": 0.0000125,
+          "hlOpenInterestUsd": 13898763.425999995
         }
       },
       "candidateSetup": {
-        "direction": "LONG",
-        "setupCode": "LIQUIDITY_SWEEP_RECLAIM",
-        "setupName": "Range Low Demand Reaction (Long)",
-        "entryLow": 38.99,
-        "entryHigh": 38.84,
-        "stopLoss": 38.6919,
-        "tp1": 39.1363,
-        "tp2": 40.8471,
-        "rr": 13.55,
-        "stopDistancePct": 0.38,
+        "direction": "SHORT",
+        "setupCode": "DEVIATION_REJECTION_SHORT",
+        "setupName": "Supply Wall Rejection (Short)",
+        "entryLow": 42.71,
+        "entryHigh": 42.7986,
+        "stopLoss": 43.0645,
+        "tp1": 42.001,
+        "tp2": 38.5252,
+        "rr": 11.8,
+        "stopDistancePct": 0.83,
         "zoneTaps": 1,
         "confidenceScore": 75,
         "confluences": [
-          "Whale Bid Wall $40,300 (7.4x)"
+          "Whale Ask Wall $29,596 (5.1x)"
         ]
       },
       "gate": {
@@ -352,9 +352,9 @@
         "positionSizing": {
           "baseEquityUsdt": 1000,
           "riskAmountUsdt": 10,
-          "notionalSizeUsdt": 2631.58,
-          "suggestedIsolatedLeverage": "6x",
-          "executionPlan": "Entry 38.99 - 38.84 | SL 38.6919 (-0.38%) | TP1 39.1363 (Close 60%, geser SL ke Break-Even) | TP2 40.8471"
+          "notionalSizeUsdt": 1204.82,
+          "suggestedIsolatedLeverage": "3x",
+          "executionPlan": "Entry 42.71 - 42.7986 | SL 43.0645 (-0.83%) | TP1 42.001 (Close 60%, geser SL ke Break-Even) | TP2 38.5252"
         }
       },
       "aiReview": {
@@ -368,120 +368,98 @@
       "symbol": "TRB",
       "pair": "TRBUSDT",
       "category": "SCALP_FAV",
-      "price": 11.57,
-      "timestamp": "2026-12-15T10:36:50.850Z",
+      "price": 11.72,
+      "timestamp": "2026-12-16T04:52:11.062Z",
       "structure": {
         "range1hHigh": 12.4,
         "range1hLow": 11.42,
-        "relativePosition": 0.194,
-        "inNoTradeMidRange": false,
+        "relativePosition": 0.378,
+        "inNoTradeMidRange": true,
         "mondayHigh": 12.4,
         "mondayLow": 11.57,
         "fib075": 11.665,
         "fib0786": 11.6297,
-        "ema20_1h": 11.7003,
-        "ema50_1h": 11.8558,
+        "ema20_1h": 11.7101,
+        "ema50_1h": 11.7813,
         "supportTaps": 1,
         "resistanceTaps": 1
       },
       "liquidity": {
         "primaryExchange": "BINANCE",
         "bidWall": {
-          "price": 11.34,
-          "usd": 6132,
-          "strength": 3.2
+          "price": 11.56,
+          "usd": 12596,
+          "strength": 5.3
         },
         "askWall": {
-          "price": 11.82,
-          "usd": 5122,
-          "strength": 3.1
+          "price": 11.9,
+          "usd": 148097,
+          "strength": 15.5
         },
-        "imbalanceRatio": 1.19,
+        "imbalanceRatio": 0.23,
         "fundingRatePct": 0,
         "openInterestUsd": 0,
-        "volumeSpike15m": 0.55,
+        "volumeSpike15m": 1.3,
         "venuesActive": {
           "bybit": false,
           "binance": true,
           "hyperliquid": true,
           "hlFundingRate": 0.0000125,
-          "hlOpenInterestUsd": 286523.18028000003
+          "hlOpenInterestUsd": 286335.42536
         }
       },
-      "candidateSetup": {
-        "direction": "LONG",
-        "setupCode": "LIQUIDITY_SWEEP_RECLAIM",
-        "setupName": "Range Low Demand Reaction (Long)",
-        "entryLow": 11.57,
-        "entryHigh": 11.57,
-        "stopLoss": 11.5533,
-        "tp1": 11.6035,
-        "tp2": 11.8082,
-        "rr": 14.22,
-        "stopDistancePct": 0.14,
-        "zoneTaps": 1,
-        "confidenceScore": 75,
-        "confluences": [
-          "Whale Bid Wall $6,132 (3.2x)"
-        ]
-      },
+      "candidateSetup": null,
       "gate": {
         "approved": false,
-        "status": "REJECTED_BY_GATE",
+        "status": "WAIT_NO_TRIGGER",
         "reasons": [
-          "STOP TOO TIGHT: Jarak SL 0.14% terlalu rapat (< 0.25%), rawan terkena noise & fee bursa."
+          "Belum ada Trigger Sweep/Flip/Fib 0.75 terkonfirmasi. @eliz883: Jangan menebak pasar, tunggu harga menjemput level."
         ],
-        "positionSizing": {
-          "baseEquityUsdt": 1000,
-          "riskAmountUsdt": 10,
-          "notionalSizeUsdt": 7142.86,
-          "suggestedIsolatedLeverage": "15x",
-          "executionPlan": "Entry 11.57 - 11.57 | SL 11.5533 (-0.14%) | TP1 11.6035 (Close 60%, geser SL ke Break-Even) | TP2 11.8082"
-        }
+        "positionSizing": null
       }
     },
     {
       "symbol": "HBAR",
       "pair": "HBARUSDT",
       "category": "SCALP_FAV",
-      "price": 0.04592,
-      "timestamp": "2026-12-15T10:36:50.850Z",
+      "price": 0.04612,
+      "timestamp": "2026-12-16T04:52:11.062Z",
       "structure": {
         "range1hHigh": 0.04862,
-        "range1hLow": 0.04504,
-        "relativePosition": 0.193,
+        "range1hLow": 0.04472,
+        "relativePosition": 0.259,
         "inNoTradeMidRange": false,
         "mondayHigh": 0.04862,
         "mondayLow": 0.04507,
-        "fib075": 0.04593,
-        "fib0786": 0.04581,
-        "ema20_1h": 0.046,
-        "ema50_1h": 0.04658,
-        "supportTaps": 3,
+        "fib075": 0.04569,
+        "fib0786": 0.04555,
+        "ema20_1h": 0.04567,
+        "ema50_1h": 0.04608,
+        "supportTaps": 1,
         "resistanceTaps": 1
       },
       "liquidity": {
         "primaryExchange": "BINANCE",
         "bidWall": {
-          "price": 0.04523,
-          "usd": 112781,
-          "strength": 10.9
+          "price": 0.04568,
+          "usd": 110468,
+          "strength": 14.8
         },
         "askWall": {
-          "price": 0.04635,
-          "usd": 111138,
-          "strength": 16.3
+          "price": 0.04654,
+          "usd": 111053,
+          "strength": 17.6
         },
-        "imbalanceRatio": 1.49,
+        "imbalanceRatio": 1.23,
         "fundingRatePct": 0,
         "openInterestUsd": 0,
-        "volumeSpike15m": 1.46,
+        "volumeSpike15m": 2.1,
         "venuesActive": {
           "bybit": false,
           "binance": true,
           "hyperliquid": true,
           "hlFundingRate": 0.0000125,
-          "hlOpenInterestUsd": 3858624.050852
+          "hlOpenInterestUsd": 3884436.9826080003
         }
       },
       "candidateSetup": null,
@@ -498,44 +476,44 @@
       "symbol": "ARB",
       "pair": "ARBUSDT",
       "category": "ALT",
-      "price": 0.0969,
-      "timestamp": "2026-12-15T10:36:50.851Z",
+      "price": 0.099,
+      "timestamp": "2026-12-16T04:52:11.062Z",
       "structure": {
         "range1hHigh": 0.1043,
         "range1hLow": 0.0945,
-        "relativePosition": 0.337,
-        "inNoTradeMidRange": false,
+        "relativePosition": 0.561,
+        "inNoTradeMidRange": true,
         "mondayHigh": 0.1043,
         "mondayLow": 0.0945,
         "fib075": 0.09695,
         "fib0786": 0.0966,
-        "ema20_1h": 0.09809,
-        "ema50_1h": 0.09895,
+        "ema20_1h": 0.0982,
+        "ema50_1h": 0.09856,
         "supportTaps": 1,
         "resistanceTaps": 1
       },
       "liquidity": {
         "primaryExchange": "BINANCE",
         "bidWall": {
-          "price": 0.0965,
-          "usd": 66969,
-          "strength": 8.6
+          "price": 0.0986,
+          "usd": 37462,
+          "strength": 5.2
         },
         "askWall": {
-          "price": 0.0972,
-          "usd": 24463,
-          "strength": 4.6
+          "price": 0.0993,
+          "usd": 23882,
+          "strength": 4.8
         },
-        "imbalanceRatio": 1.48,
+        "imbalanceRatio": 1.45,
         "fundingRatePct": 0,
         "openInterestUsd": 0,
-        "volumeSpike15m": 0.89,
+        "volumeSpike15m": 0.49,
         "venuesActive": {
           "bybit": false,
           "binance": true,
           "hyperliquid": true,
-          "hlFundingRate": 0.0000068783,
-          "hlOpenInterestUsd": 4963790.247808
+          "hlFundingRate": -0.0000190141,
+          "hlOpenInterestUsd": 4842872.398272
         }
       },
       "candidateSetup": null,
@@ -552,61 +530,61 @@
       "symbol": "SUI",
       "pair": "SUIUSDT",
       "category": "ALT",
-      "price": 0.5429,
-      "timestamp": "2026-12-15T10:36:50.851Z",
+      "price": 0.536,
+      "timestamp": "2026-12-16T04:52:11.063Z",
       "structure": {
-        "range1hHigh": 0.5893,
-        "range1hLow": 0.5321,
-        "relativePosition": 0.15,
+        "range1hHigh": 0.5846,
+        "range1hLow": 0.5262,
+        "relativePosition": 0.166,
         "inNoTradeMidRange": false,
         "mondayHigh": 0.5846,
         "mondayLow": 0.5453,
-        "fib075": 0.5464,
-        "fib0786": 0.54434,
-        "ema20_1h": 0.55023,
-        "ema50_1h": 0.56325,
-        "supportTaps": 2,
-        "resistanceTaps": 1
+        "fib075": 0.5408,
+        "fib0786": 0.5387,
+        "ema20_1h": 0.53986,
+        "ema50_1h": 0.5507,
+        "supportTaps": 1,
+        "resistanceTaps": 4
       },
       "liquidity": {
         "primaryExchange": "BINANCE",
         "bidWall": {
-          "price": 0.5405,
-          "usd": 79121,
-          "strength": 9
+          "price": 0.5336,
+          "usd": 71213,
+          "strength": 8
         },
         "askWall": {
-          "price": 0.5453,
-          "usd": 71393,
+          "price": 0.5383,
+          "usd": 71291,
           "strength": 11.1
         },
-        "imbalanceRatio": 1.39,
+        "imbalanceRatio": 1.42,
         "fundingRatePct": 0,
         "openInterestUsd": 0,
-        "volumeSpike15m": 0.53,
+        "volumeSpike15m": 0.16,
         "venuesActive": {
           "bybit": false,
           "binance": true,
           "hyperliquid": true,
-          "hlFundingRate": -0.0000177391,
-          "hlOpenInterestUsd": 12143318.07162
+          "hlFundingRate": -8.149e-7,
+          "hlOpenInterestUsd": 12010320.644399999
         }
       },
       "candidateSetup": {
         "direction": "LONG",
         "setupCode": "LIQUIDITY_SWEEP_RECLAIM",
         "setupName": "Range Low Demand Reaction (Long)",
-        "entryLow": 0.5421,
-        "entryHigh": 0.5429,
-        "stopLoss": 0.53969,
-        "tp1": 0.54932,
-        "tp2": 0.58753,
-        "rr": 13.9,
-        "stopDistancePct": 0.59,
-        "zoneTaps": 2,
+        "entryLow": 0.5352,
+        "entryHigh": 0.536,
+        "stopLoss": 0.5328,
+        "tp1": 0.5424,
+        "tp2": 0.58285,
+        "rr": 14.64,
+        "stopDistancePct": 0.6,
+        "zoneTaps": 1,
         "confidenceScore": 75,
         "confluences": [
-          "Whale Bid Wall $79,121 (9x)"
+          "Whale Bid Wall $71,213 (8x)"
         ]
       },
       "gate": {
@@ -618,9 +596,9 @@
         "positionSizing": {
           "baseEquityUsdt": 1000,
           "riskAmountUsdt": 10,
-          "notionalSizeUsdt": 1694.92,
+          "notionalSizeUsdt": 1666.67,
           "suggestedIsolatedLeverage": "4x",
-          "executionPlan": "Entry 0.5421 - 0.5429 | SL 0.53969 (-0.59%) | TP1 0.54932 (Close 60%, geser SL ke Break-Even) | TP2 0.58753"
+          "executionPlan": "Entry 0.5352 - 0.536 | SL 0.5328 (-0.6%) | TP1 0.5424 (Close 60%, geser SL ke Break-Even) | TP2 0.58285"
         }
       },
       "aiReview": {

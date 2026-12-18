@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T23:55:20.428Z",
+  "updatedAt": "2026-12-18T04:18:10.321Z",
   "stats": {
     "totalClosed": 81,
     "wins": 5,
@@ -27,7 +27,7 @@
       "rr": 13.06,
       "stopDistancePct": 0.81,
       "tp1Hit": true,
-      "lastCheckedPrice": 0.5583,
+      "lastCheckedPrice": 0.5644,
       "sizing": {
         "baseEquityUsdt": 1000,
         "riskAmountUsdt": 10,
@@ -54,7 +54,7 @@
       "rr": 18.58,
       "stopDistancePct": 0.53,
       "tp1Hit": true,
-      "lastCheckedPrice": 0.1042,
+      "lastCheckedPrice": 0.1059,
       "sizing": {
         "baseEquityUsdt": 1000,
         "riskAmountUsdt": 10,
@@ -81,7 +81,7 @@
       "rr": 8.45,
       "stopDistancePct": 0.97,
       "tp1Hit": true,
-      "lastCheckedPrice": 0.04708,
+      "lastCheckedPrice": 0.04725,
       "sizing": {
         "baseEquityUsdt": 1000,
         "riskAmountUsdt": 10,
@@ -108,7 +108,7 @@
       "rr": 19.82,
       "stopDistancePct": 0.35,
       "tp1Hit": true,
-      "lastCheckedPrice": 4.724,
+      "lastCheckedPrice": 4.774,
       "sizing": {
         "baseEquityUsdt": 1000,
         "riskAmountUsdt": 10,
@@ -135,7 +135,7 @@
       "rr": 4.98,
       "stopDistancePct": 2.13,
       "tp1Hit": false,
-      "lastCheckedPrice": 0.00000375,
+      "lastCheckedPrice": 0.00000374,
       "sizing": {
         "baseEquityUsdt": 1000,
         "riskAmountUsdt": 10,
@@ -162,7 +162,7 @@
       "rr": 12.93,
       "stopDistancePct": 0.65,
       "tp1Hit": true,
-      "lastCheckedPrice": 55.99,
+      "lastCheckedPrice": 55.68,
       "sizing": {
         "baseEquityUsdt": 1000,
         "riskAmountUsdt": 10,

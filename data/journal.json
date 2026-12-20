@@ -1,15 +1,42 @@
 {
-  "updatedAt": "2026-12-20T13:04:56.512Z",
+  "updatedAt": "2026-12-20T17:46:23.154Z",
   "stats": {
     "totalClosed": 84,
     "wins": 4,
-    "breakevenOrPartial": 31,
-    "losses": 49,
-    "winRatePct": 41.7,
-    "netRMultiple": -2.95,
-    "expectancyR": -0.04
+    "breakevenOrPartial": 32,
+    "losses": 48,
+    "winRatePct": 42.9,
+    "netRMultiple": -1.05,
+    "expectancyR": -0.01
   },
   "activeSignals": [
+    {
+      "id": "LTC-SHORT-1797788783154",
+      "createdAt": "2026-12-20T17:46:23.154Z",
+      "symbol": "LTC",
+      "pair": "LTCUSDT",
+      "direction": "SHORT",
+      "setupCode": "DEVIATION_REJECTION_SHORT",
+      "setupName": "Supply Wall Rejection (Short)",
+      "entryLow": 44.34,
+      "entryHigh": 44.28,
+      "initialStopLoss": 44.4666,
+      "stopLoss": 44.4666,
+      "tp1": 44.0868,
+      "tp2": 41.0728,
+      "rr": 25.81,
+      "stopDistancePct": 0.29,
+      "tp1Hit": false,
+      "lastCheckedPrice": 44.34,
+      "sizing": {
+        "baseEquityUsdt": 1000,
+        "riskAmountUsdt": 10,
+        "notionalSizeUsdt": 3448.28,
+        "suggestedIsolatedLeverage": "7x",
+        "executionPlan": "Entry 44.34 - 44.28 | SL 44.4666 (-0.29%) | TP1 44.0868 (Close 60%, geser SL ke Break-Even) | TP2 41.0728"
+      },
+      "aiNote": "Tervalidasi otomatis oleh aturan kuantitatif @eliz883 (Sweep/Fib/EMA + Orderbook Wall + Strict Gate). Set GEMINI_API_KEY di GitHub Secrets untuk narasi AI tambahan."
+    },
     {
       "id": "ARB-SHORT-1797749647055",
       "createdAt": "2026-12-20T06:54:07.055Z",
@@ -27,7 +54,7 @@
       "rr": 23.68,
       "stopDistancePct": 0.41,
       "tp1Hit": true,
-      "lastCheckedPrice": 0.1137,
+      "lastCheckedPrice": 0.1123,
       "sizing": {
         "baseEquityUsdt": 1000,
         "riskAmountUsdt": 10,
@@ -36,7 +63,9 @@
         "executionPlan": "Entry 0.1147 - 0.11482 | SL 0.11517 (-0.41%) | TP1 0.11375 (Close 60%, geser SL ke Break-Even) | TP2 0.10351"
       },
       "aiNote": "Tervalidasi otomatis oleh aturan kuantitatif @eliz883 (Sweep/Fib/EMA + Orderbook Wall + Strict Gate). Set GEMINI_API_KEY di GitHub Secrets untuk narasi AI tambahan."
-    },
+    }
+  ],
+  "closedSignals": [
     {
       "id": "HBAR-SHORT-1797729633510",
       "createdAt": "2026-12-20T01:20:33.510Z",
@@ -62,10 +91,12 @@
         "suggestedIsolatedLeverage": "2x",
         "executionPlan": "Entry 0.04833 - 0.04846 | SL 0.04885 (-1.08%) | TP1 0.04755 (Close 60%, geser SL ke Break-Even) | TP2 0.04619"
       },
-      "aiNote": "Tervalidasi otomatis oleh aturan kuantitatif @eliz883 (Sweep/Fib/EMA + Orderbook Wall + Strict Gate). Set GEMINI_API_KEY di GitHub Secrets untuk narasi AI tambahan."
-    }
-  ],
-  "closedSignals": [
+      "aiNote": "Tervalidasi otomatis oleh aturan kuantitatif @eliz883 (Sweep/Fib/EMA + Orderbook Wall + Strict Gate). Set GEMINI_API_KEY di GitHub Secrets untuk narasi AI tambahan.",
+      "status": "TP1_EXPIRED_PROFIT",
+      "closedAt": "2026-12-20T17:46:23.154Z",
+      "exitPrice": 0.04752,
+      "realizedR": 0.9
+    },
     {
       "id": "INJ-SHORT-1797719233375",
       "createdAt": "2026-12-19T22:27:13.375Z",
@@ -3134,37 +3165,6 @@
       "closedAt": "2026-12-03T19:05:26.420Z",
       "exitPrice": 0.1171,
       "realizedR": 0.9
-    },
-    {
-      "id": "PEPE-LONG-1796163548001",
-      "createdAt": "2026-12-01T22:19:08.001Z",
-      "symbol": "PEPE",
-      "pair": "PEPEUSDT",
-      "direction": "LONG",
-      "setupCode": "ELIZ_FIB_075_BOUNCE",
-      "setupName": "Eliz Custom Fib 0.75 Retest Bounce (Long)",
-      "entryLow": 0.0000035,
-      "entryHigh": 0.00000352,
-      "initialStopLoss": 0.00000347,
-      "stopLoss": 0.00000347,
-      "tp1": 0.00000363,
-      "tp2": 0.00000375,
-      "rr": 4.99,
-      "stopDistancePct": 1.3,
-      "tp1Hit": false,
-      "lastCheckedPrice": 0.00000352,
-      "sizing": {
-        "baseEquityUsdt": 1000,
-        "riskAmountUsdt": 10,
-        "notionalSizeUsdt": 769.23,
-        "suggestedIsolatedLeverage": "2x",
-        "executionPlan": "Entry 0.0000035 - 0.00000352 | SL 0.00000347 (-1.3%) | TP1 0.00000363 (Close 60%, geser SL ke Break-Even) | TP2 0.00000375"
-      },
-      "aiNote": "Tervalidasi otomatis oleh aturan kuantitatif @eliz883 (Sweep/Fib/EMA + Orderbook Wall + Strict Gate). Set GEMINI_API_KEY di GitHub Secrets untuk narasi AI tambahan.",
-      "status": "STOPPED_OUT",
-      "closedAt": "2026-12-02T17:44:17.407Z",
-      "exitPrice": 0.00000347,
-      "realizedR": -1
     }
   ]
 }

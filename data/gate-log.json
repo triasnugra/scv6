@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-20T06:54:07.056Z",
+  "updatedAt": "2026-12-20T13:04:56.512Z",
   "logs": [
     {
-      "timestamp": "2026-12-20T06:54:07.019Z",
+      "timestamp": "2026-12-20T13:04:56.230Z",
       "symbol": "BTC",
-      "price": 46562.59,
+      "price": 46577.71,
       "setup": "NONE",
       "direction": "WAIT",
       "status": "WAIT_NO_TRIGGER",
@@ -13,20 +13,20 @@
       ]
     },
     {
-      "timestamp": "2026-12-20T06:54:07.020Z",
+      "timestamp": "2026-12-20T13:04:56.509Z",
       "symbol": "ETH",
-      "price": 1548.33,
-      "setup": "NONE",
-      "direction": "WAIT",
-      "status": "WAIT_NO_TRIGGER",
+      "price": 1557.58,
+      "setup": "DEVIATION_REJECTION_SHORT",
+      "direction": "SHORT",
+      "status": "REJECTED_BY_GATE",
       "reasons": [
-        "Belum ada Trigger Sweep/Flip/Fib 0.75 terkonfirmasi. @eliz883: Jangan menebak pasar, tunggu harga menjemput level."
+        "STOP TOO TIGHT: Jarak SL 0.17% terlalu rapat (< 0.25%), rawan terkena noise & fee bursa."
       ]
     },
     {
-      "timestamp": "2026-12-20T06:54:07.052Z",
+      "timestamp": "2026-12-20T13:04:56.509Z",
       "symbol": "SOL",
-      "price": 59.51,
+      "price": 60.15,
       "setup": "DEVIATION_REJECTION_SHORT",
       "direction": "SHORT",
       "status": "REJECTED_BY_GATE",
@@ -35,9 +35,9 @@
       ]
     },
     {
-      "timestamp": "2026-12-20T06:54:07.052Z",
+      "timestamp": "2026-12-20T13:04:56.510Z",
       "symbol": "PEPE",
-      "price": 0.00000413,
+      "price": 0.00000408,
       "setup": "NONE",
       "direction": "WAIT",
       "status": "WAIT_NO_TRIGGER",
@@ -46,9 +46,9 @@
       ]
     },
     {
-      "timestamp": "2026-12-20T06:54:07.052Z",
+      "timestamp": "2026-12-20T13:04:56.510Z",
       "symbol": "INJ",
-      "price": 5.079,
+      "price": 5.065,
       "setup": "NONE",
       "direction": "WAIT",
       "status": "WAIT_NO_TRIGGER",
@@ -57,9 +57,9 @@
       ]
     },
     {
-      "timestamp": "2026-12-20T06:54:07.052Z",
+      "timestamp": "2026-12-20T13:04:56.510Z",
       "symbol": "LTC",
-      "price": 42.73,
+      "price": 42.9,
       "setup": "NONE",
       "direction": "WAIT",
       "status": "WAIT_NO_TRIGGER",
@@ -68,9 +68,9 @@
       ]
     },
     {
-      "timestamp": "2026-12-20T06:54:07.053Z",
+      "timestamp": "2026-12-20T13:04:56.510Z",
       "symbol": "TRB",
-      "price": 12.16,
+      "price": 11.98,
       "setup": "NONE",
       "direction": "WAIT",
       "status": "WAIT_NO_TRIGGER",
@@ -79,9 +79,9 @@
       ]
     },
     {
-      "timestamp": "2026-12-20T06:54:07.053Z",
+      "timestamp": "2026-12-20T13:04:56.510Z",
       "symbol": "HBAR",
-      "price": 0.04773,
+      "price": 0.04748,
       "setup": "NONE",
       "direction": "WAIT",
       "status": "WAIT_NO_TRIGGER",
@@ -90,9 +90,9 @@
       ]
     },
     {
-      "timestamp": "2026-12-20T06:54:07.053Z",
+      "timestamp": "2026-12-20T13:04:56.510Z",
       "symbol": "ARB",
-      "price": 0.1147,
+      "price": 0.1137,
       "setup": "DEVIATION_REJECTION_SHORT",
       "direction": "SHORT",
       "status": "APPROVED_TRIGGER",
@@ -101,9 +101,9 @@
       ]
     },
     {
-      "timestamp": "2026-12-20T06:54:07.054Z",
+      "timestamp": "2026-12-20T13:04:56.511Z",
       "symbol": "SUI",
-      "price": 0.5972,
+      "price": 0.5966,
       "setup": "NONE",
       "direction": "WAIT",
       "status": "WAIT_NO_TRIGGER",

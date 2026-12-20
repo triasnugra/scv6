@@ -1,44 +1,44 @@
 {
-  "updatedAt": "2026-12-19T22:27:13.375Z",
+  "updatedAt": "2026-12-20T01:20:33.510Z",
   "logs": [
     {
-      "timestamp": "2026-12-19T22:27:13.362Z",
+      "timestamp": "2026-12-20T01:20:33.505Z",
       "symbol": "BTC",
-      "price": 47125.93,
+      "price": 46978.58,
       "setup": "DEVIATION_REJECTION_SHORT",
       "direction": "SHORT",
       "status": "REJECTED_BY_GATE",
       "reasons": [
-        "ZONE EXHAUSTED: Level sudah diuji 3x (batas maksimal @eliz883 adalah 2x pantulan).",
+        "ZONE EXHAUSTED: Level sudah diuji 4x (batas maksimal @eliz883 adalah 2x pantulan).",
+        "STOP TOO TIGHT: Jarak SL 0.16% terlalu rapat (< 0.25%), rawan terkena noise & fee bursa."
+      ]
+    },
+    {
+      "timestamp": "2026-12-20T01:20:33.505Z",
+      "symbol": "ETH",
+      "price": 1563.44,
+      "setup": "DEVIATION_REJECTION_SHORT",
+      "direction": "SHORT",
+      "status": "REJECTED_BY_GATE",
+      "reasons": [
         "STOP TOO TIGHT: Jarak SL 0.15% terlalu rapat (< 0.25%), rawan terkena noise & fee bursa."
       ]
     },
     {
-      "timestamp": "2026-12-19T22:27:13.363Z",
-      "symbol": "ETH",
-      "price": 1558.94,
-      "setup": "DEVIATION_REJECTION_SHORT",
-      "direction": "SHORT",
-      "status": "REJECTED_BY_GATE",
-      "reasons": [
-        "STOP TOO TIGHT: Jarak SL 0.18% terlalu rapat (< 0.25%), rawan terkena noise & fee bursa."
-      ]
-    },
-    {
-      "timestamp": "2026-12-19T22:27:13.363Z",
+      "timestamp": "2026-12-20T01:20:33.506Z",
       "symbol": "SOL",
       "price": 60.18,
       "setup": "DEVIATION_REJECTION_SHORT",
       "direction": "SHORT",
-      "status": "APPROVED_TRIGGER",
+      "status": "REJECTED_BY_GATE",
       "reasons": [
-        "Semua kriteria Trigger, Invalidation ketat, R:R, & Likuiditas @eliz883 terpenuhi."
+        "ZONE EXHAUSTED: Level sudah diuji 3x (batas maksimal @eliz883 adalah 2x pantulan)."
       ]
     },
     {
-      "timestamp": "2026-12-19T22:27:13.363Z",
+      "timestamp": "2026-12-20T01:20:33.506Z",
       "symbol": "PEPE",
-      "price": 0.00000416,
+      "price": 0.00000413,
       "setup": "NONE",
       "direction": "WAIT",
       "status": "WAIT_NO_TRIGGER",
@@ -47,9 +47,9 @@
       ]
     },
     {
-      "timestamp": "2026-12-19T22:27:13.364Z",
+      "timestamp": "2026-12-20T01:20:33.506Z",
       "symbol": "INJ",
-      "price": 5.2,
+      "price": 5.107,
       "setup": "DEVIATION_REJECTION_SHORT",
       "direction": "SHORT",
       "status": "APPROVED_TRIGGER",
@@ -58,9 +58,9 @@
       ]
     },
     {
-      "timestamp": "2026-12-19T22:27:13.364Z",
+      "timestamp": "2026-12-20T01:20:33.507Z",
       "symbol": "LTC",
-      "price": 44.07,
+      "price": 43.43,
       "setup": "DEVIATION_REJECTION_SHORT",
       "direction": "SHORT",
       "status": "APPROVED_TRIGGER",
@@ -69,9 +69,9 @@
       ]
     },
     {
-      "timestamp": "2026-12-19T22:27:13.364Z",
+      "timestamp": "2026-12-20T01:20:33.507Z",
       "symbol": "TRB",
-      "price": 12.21,
+      "price": 12.23,
       "setup": "NONE",
       "direction": "WAIT",
       "status": "WAIT_NO_TRIGGER",
@@ -80,9 +80,9 @@
       ]
     },
     {
-      "timestamp": "2026-12-19T22:27:13.364Z",
+      "timestamp": "2026-12-20T01:20:33.507Z",
       "symbol": "HBAR",
-      "price": 0.04884,
+      "price": 0.04833,
       "setup": "DEVIATION_REJECTION_SHORT",
       "direction": "SHORT",
       "status": "APPROVED_TRIGGER",
@@ -91,25 +91,25 @@
       ]
     },
     {
-      "timestamp": "2026-12-19T22:27:13.365Z",
+      "timestamp": "2026-12-20T01:20:33.507Z",
       "symbol": "ARB",
-      "price": 0.1098,
+      "price": 0.1111,
+      "setup": "DEVIATION_REJECTION_SHORT",
+      "direction": "SHORT",
+      "status": "APPROVED_TRIGGER",
+      "reasons": [
+        "Semua kriteria Trigger, Invalidation ketat, R:R, & Likuiditas @eliz883 terpenuhi."
+      ]
+    },
+    {
+      "timestamp": "2026-12-20T01:20:33.508Z",
+      "symbol": "SUI",
+      "price": 0.605,
       "setup": "NONE",
       "direction": "WAIT",
       "status": "WAIT_NO_TRIGGER",
       "reasons": [
         "Belum ada Trigger Sweep/Flip/Fib 0.75 terkonfirmasi. @eliz883: Jangan menebak pasar, tunggu harga menjemput level."
-      ]
-    },
-    {
-      "timestamp": "2026-12-19T22:27:13.365Z",
-      "symbol": "SUI",
-      "price": 0.6102,
-      "setup": "DEVIATION_REJECTION_SHORT",
-      "direction": "SHORT",
-      "status": "APPROVED_TRIGGER",
-      "reasons": [
-        "Semua kriteria Trigger, Invalidation ketat, R:R, & Likuiditas @eliz883 terpenuhi."
       ]
     }
   ]

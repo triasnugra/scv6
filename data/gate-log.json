@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-22T17:51:38.046Z",
+  "updatedAt": "2026-12-22T22:48:05.923Z",
   "logs": [
     {
-      "timestamp": "2026-12-22T17:51:38.017Z",
+      "timestamp": "2026-12-22T22:48:05.893Z",
       "symbol": "BTC",
-      "price": 45173.01,
+      "price": 48603.6,
       "setup": "NONE",
       "direction": "WAIT",
       "status": "WAIT_NO_TRIGGER",
@@ -13,31 +13,32 @@
       ]
     },
     {
-      "timestamp": "2026-12-22T17:51:38.042Z",
+      "timestamp": "2026-12-22T22:48:05.920Z",
       "symbol": "ETH",
-      "price": 1465.69,
-      "setup": "LIQUIDITY_SWEEP_RECLAIM",
-      "direction": "LONG",
+      "price": 1559.18,
+      "setup": "DEVIATION_REJECTION_SHORT",
+      "direction": "SHORT",
       "status": "REJECTED_BY_GATE",
       "reasons": [
+        "ZONE EXHAUSTED: Level sudah diuji 3x (batas maksimal @eliz883 adalah 2x pantulan).",
         "STOP TOO TIGHT: Jarak SL 0.15% terlalu rapat (< 0.25%), rawan terkena noise & fee bursa."
       ]
     },
     {
-      "timestamp": "2026-12-22T17:51:38.042Z",
+      "timestamp": "2026-12-22T22:48:05.920Z",
       "symbol": "SOL",
-      "price": 57.13,
-      "setup": "LIQUIDITY_SWEEP_RECLAIM",
-      "direction": "LONG",
+      "price": 61.55,
+      "setup": "DEVIATION_REJECTION_SHORT",
+      "direction": "SHORT",
       "status": "APPROVED_TRIGGER",
       "reasons": [
         "Semua kriteria Trigger, Invalidation ketat, R:R, & Likuiditas @eliz883 terpenuhi."
       ]
     },
     {
-      "timestamp": "2026-12-22T17:51:38.042Z",
+      "timestamp": "2026-12-22T22:48:05.920Z",
       "symbol": "PEPE",
-      "price": 0.00000388,
+      "price": 0.00000412,
       "setup": "NONE",
       "direction": "WAIT",
       "status": "WAIT_NO_TRIGGER",
@@ -46,69 +47,69 @@
       ]
     },
     {
-      "timestamp": "2026-12-22T17:51:38.043Z",
+      "timestamp": "2026-12-22T22:48:05.920Z",
       "symbol": "INJ",
-      "price": 4.783,
-      "setup": "LIQUIDITY_SWEEP_RECLAIM",
-      "direction": "LONG",
+      "price": 5.137,
+      "setup": "DEVIATION_REJECTION_SHORT",
+      "direction": "SHORT",
       "status": "APPROVED_TRIGGER",
       "reasons": [
         "Semua kriteria Trigger, Invalidation ketat, R:R, & Likuiditas @eliz883 terpenuhi."
       ]
     },
     {
-      "timestamp": "2026-12-22T17:51:38.043Z",
+      "timestamp": "2026-12-22T22:48:05.921Z",
       "symbol": "LTC",
-      "price": 41.42,
-      "setup": "LIQUIDITY_SWEEP_RECLAIM",
-      "direction": "LONG",
+      "price": 43.41,
+      "setup": "DEVIATION_REJECTION_SHORT",
+      "direction": "SHORT",
       "status": "APPROVED_TRIGGER",
       "reasons": [
         "Semua kriteria Trigger, Invalidation ketat, R:R, & Likuiditas @eliz883 terpenuhi."
       ]
     },
     {
-      "timestamp": "2026-12-22T17:51:38.043Z",
+      "timestamp": "2026-12-22T22:48:05.921Z",
       "symbol": "TRB",
-      "price": 11.25,
-      "setup": "LIQUIDITY_SWEEP_RECLAIM",
-      "direction": "LONG",
+      "price": 11.94,
+      "setup": "DEVIATION_REJECTION_SHORT",
+      "direction": "SHORT",
       "status": "APPROVED_TRIGGER",
       "reasons": [
         "Semua kriteria Trigger, Invalidation ketat, R:R, & Likuiditas @eliz883 terpenuhi."
       ]
     },
     {
-      "timestamp": "2026-12-22T17:51:38.043Z",
+      "timestamp": "2026-12-22T22:48:05.921Z",
       "symbol": "HBAR",
-      "price": 0.04397,
-      "setup": "LIQUIDITY_SWEEP_RECLAIM",
-      "direction": "LONG",
-      "status": "APPROVED_TRIGGER",
+      "price": 0.04671,
+      "setup": "DEVIATION_REJECTION_SHORT",
+      "direction": "SHORT",
+      "status": "REJECTED_BY_GATE",
       "reasons": [
-        "Semua kriteria Trigger, Invalidation ketat, R:R, & Likuiditas @eliz883 terpenuhi."
+        "ZONE EXHAUSTED: Level sudah diuji 3x (batas maksimal @eliz883 adalah 2x pantulan)."
       ]
     },
     {
-      "timestamp": "2026-12-22T17:51:38.044Z",
+      "timestamp": "2026-12-22T22:48:05.921Z",
       "symbol": "ARB",
-      "price": 0.0997,
-      "setup": "LIQUIDITY_SWEEP_RECLAIM",
-      "direction": "LONG",
+      "price": 0.1101,
+      "setup": "DEVIATION_REJECTION_SHORT",
+      "direction": "SHORT",
       "status": "APPROVED_TRIGGER",
       "reasons": [
         "Semua kriteria Trigger, Invalidation ketat, R:R, & Likuiditas @eliz883 terpenuhi."
       ]
     },
     {
-      "timestamp": "2026-12-22T17:51:38.044Z",
+      "timestamp": "2026-12-22T22:48:05.921Z",
       "symbol": "SUI",
-      "price": 0.5472,
-      "setup": "LIQUIDITY_SWEEP_RECLAIM",
-      "direction": "LONG",
-      "status": "APPROVED_TRIGGER",
+      "price": 0.5873,
+      "setup": "DEVIATION_REJECTION_SHORT",
+      "direction": "SHORT",
+      "status": "REJECTED_BY_GATE",
       "reasons": [
-        "Semua kriteria Trigger, Invalidation ketat, R:R, & Likuiditas @eliz883 terpenuhi."
+        "ZONE EXHAUSTED: Level sudah diuji 3x (batas maksimal @eliz883 adalah 2x pantulan)."
       ]
     }
   ]

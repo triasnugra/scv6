@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-25T15:59:29.277Z",
+  "updatedAt": "2026-12-25T21:15:09.108Z",
   "logs": [
     {
-      "timestamp": "2026-12-25T15:59:29.241Z",
+      "timestamp": "2026-12-25T21:15:09.075Z",
       "symbol": "BTC",
-      "price": 49448.06,
+      "price": 49454.23,
       "setup": "NONE",
       "direction": "WAIT",
       "status": "WAIT_NO_TRIGGER",
@@ -13,9 +13,9 @@
       ]
     },
     {
-      "timestamp": "2026-12-25T15:59:29.241Z",
+      "timestamp": "2026-12-25T21:15:09.076Z",
       "symbol": "ETH",
-      "price": 1573.76,
+      "price": 1574.46,
       "setup": "NONE",
       "direction": "WAIT",
       "status": "WAIT_NO_TRIGGER",
@@ -24,9 +24,9 @@
       ]
     },
     {
-      "timestamp": "2026-12-25T15:59:29.242Z",
+      "timestamp": "2026-12-25T21:15:09.076Z",
       "symbol": "SOL",
-      "price": 60.98,
+      "price": 60.86,
       "setup": "NONE",
       "direction": "WAIT",
       "status": "WAIT_NO_TRIGGER",
@@ -35,22 +35,20 @@
       ]
     },
     {
-      "timestamp": "2026-12-25T15:59:29.273Z",
+      "timestamp": "2026-12-25T21:15:09.076Z",
       "symbol": "PEPE",
-      "price": 0.00000393,
+      "price": 0.00000389,
       "setup": "ELIZ_FIB_075_BOUNCE",
       "direction": "LONG",
       "status": "REJECTED_BY_GATE",
       "reasons": [
-        "MID-RANGE BLOCK: Harga berada di 41.7% range (No-Man's Land). Tidak ada keunggulan R:R.",
-        "ZONE EXHAUSTED: Level sudah diuji 4x (batas maksimal @eliz883 adalah 2x pantulan).",
-        "LOW R:R: Risk-Reward 1.33R di bawah standar minimum 1.8R."
+        "ZONE EXHAUSTED: Level sudah diuji 3x (batas maksimal @eliz883 adalah 2x pantulan)."
       ]
     },
     {
-      "timestamp": "2026-12-25T15:59:29.273Z",
+      "timestamp": "2026-12-25T21:15:09.077Z",
       "symbol": "INJ",
-      "price": 5.179,
+      "price": 5.161,
       "setup": "NONE",
       "direction": "WAIT",
       "status": "WAIT_NO_TRIGGER",
@@ -59,20 +57,20 @@
       ]
     },
     {
-      "timestamp": "2026-12-25T15:59:29.274Z",
+      "timestamp": "2026-12-25T21:15:09.105Z",
       "symbol": "LTC",
-      "price": 41.96,
-      "setup": "NONE",
-      "direction": "WAIT",
-      "status": "WAIT_NO_TRIGGER",
+      "price": 41.47,
+      "setup": "LIQUIDITY_SWEEP_RECLAIM",
+      "direction": "LONG",
+      "status": "APPROVED_TRIGGER",
       "reasons": [
-        "Belum ada Trigger Sweep/Flip/Fib 0.75 terkonfirmasi. @eliz883: Jangan menebak pasar, tunggu harga menjemput level."
+        "Semua kriteria Trigger, Invalidation ketat, R:R, & Likuiditas @eliz883 terpenuhi."
       ]
     },
     {
-      "timestamp": "2026-12-25T15:59:29.274Z",
+      "timestamp": "2026-12-25T21:15:09.105Z",
       "symbol": "TRB",
-      "price": 12.15,
+      "price": 12.24,
       "setup": "NONE",
       "direction": "WAIT",
       "status": "WAIT_NO_TRIGGER",
@@ -81,9 +79,9 @@
       ]
     },
     {
-      "timestamp": "2026-12-25T15:59:29.274Z",
+      "timestamp": "2026-12-25T21:15:09.105Z",
       "symbol": "HBAR",
-      "price": 0.04704,
+      "price": 0.04712,
       "setup": "NONE",
       "direction": "WAIT",
       "status": "WAIT_NO_TRIGGER",
@@ -92,20 +90,20 @@
       ]
     },
     {
-      "timestamp": "2026-12-25T15:59:29.274Z",
+      "timestamp": "2026-12-25T21:15:09.106Z",
       "symbol": "ARB",
-      "price": 0.1064,
-      "setup": "ELIZ_FIB_075_BOUNCE",
+      "price": 0.1063,
+      "setup": "LIQUIDITY_SWEEP_RECLAIM",
       "direction": "LONG",
       "status": "REJECTED_BY_GATE",
       "reasons": [
-        "MID-RANGE BLOCK: Harga berada di 40.0% range (No-Man's Land). Tidak ada keunggulan R:R."
+        "ZONE EXHAUSTED: Level sudah diuji 4x (batas maksimal @eliz883 adalah 2x pantulan)."
       ]
     },
     {
-      "timestamp": "2026-12-25T15:59:29.275Z",
+      "timestamp": "2026-12-25T21:15:09.106Z",
       "symbol": "SUI",
-      "price": 0.5827,
+      "price": 0.5808,
       "setup": "NONE",
       "direction": "WAIT",
       "status": "WAIT_NO_TRIGGER",

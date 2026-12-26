@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-26T14:27:54.630Z",
+  "updatedAt": "2026-12-26T19:02:03.720Z",
   "logs": [
     {
-      "timestamp": "2026-12-26T14:27:54.165Z",
+      "timestamp": "2026-12-26T19:02:03.317Z",
       "symbol": "BTC",
-      "price": 49368.02,
+      "price": 49581.16,
       "setup": "NONE",
       "direction": "WAIT",
       "status": "WAIT_NO_TRIGGER",
@@ -13,9 +13,9 @@
       ]
     },
     {
-      "timestamp": "2026-12-26T14:27:54.165Z",
+      "timestamp": "2026-12-26T19:02:03.317Z",
       "symbol": "ETH",
-      "price": 1576.45,
+      "price": 1582.21,
       "setup": "NONE",
       "direction": "WAIT",
       "status": "WAIT_NO_TRIGGER",
@@ -24,10 +24,10 @@
       ]
     },
     {
-      "timestamp": "2026-12-26T14:27:54.626Z",
+      "timestamp": "2026-12-26T19:02:03.717Z",
       "symbol": "SOL",
-      "price": 60.17,
-      "setup": "LIQUIDITY_SWEEP_RECLAIM",
+      "price": 60.36,
+      "setup": "ELIZ_FIB_075_BOUNCE",
       "direction": "LONG",
       "status": "REJECTED_BY_GATE",
       "reasons": [
@@ -35,9 +35,9 @@
       ]
     },
     {
-      "timestamp": "2026-12-26T14:27:54.626Z",
+      "timestamp": "2026-12-26T19:02:03.717Z",
       "symbol": "PEPE",
-      "price": 0.0000039,
+      "price": 0.00000389,
       "setup": "ELIZ_FIB_075_BOUNCE",
       "direction": "LONG",
       "status": "APPROVED_TRIGGER",
@@ -46,10 +46,10 @@
       ]
     },
     {
-      "timestamp": "2026-12-26T14:27:54.627Z",
+      "timestamp": "2026-12-26T19:02:03.717Z",
       "symbol": "INJ",
-      "price": 5.143,
-      "setup": "LIQUIDITY_SWEEP_RECLAIM",
+      "price": 5.149,
+      "setup": "ELIZ_FIB_075_BOUNCE",
       "direction": "LONG",
       "status": "REJECTED_BY_GATE",
       "reasons": [
@@ -57,9 +57,9 @@
       ]
     },
     {
-      "timestamp": "2026-12-26T14:27:54.627Z",
+      "timestamp": "2026-12-26T19:02:03.717Z",
       "symbol": "LTC",
-      "price": 42.18,
+      "price": 41.95,
       "setup": "NONE",
       "direction": "WAIT",
       "status": "WAIT_NO_TRIGGER",
@@ -68,9 +68,9 @@
       ]
     },
     {
-      "timestamp": "2026-12-26T14:27:54.627Z",
+      "timestamp": "2026-12-26T19:02:03.718Z",
       "symbol": "TRB",
-      "price": 12.19,
+      "price": 12.16,
       "setup": "ELIZ_FIB_075_BOUNCE",
       "direction": "LONG",
       "status": "REJECTED_BY_GATE",
@@ -79,21 +79,21 @@
       ]
     },
     {
-      "timestamp": "2026-12-26T14:27:54.627Z",
+      "timestamp": "2026-12-26T19:02:03.718Z",
       "symbol": "HBAR",
-      "price": 0.04683,
+      "price": 0.0468,
       "setup": "ELIZ_FIB_075_BOUNCE",
       "direction": "LONG",
       "status": "REJECTED_BY_GATE",
       "reasons": [
-        "ZONE EXHAUSTED: Level sudah diuji 3x (batas maksimal @eliz883 adalah 2x pantulan)."
+        "ZONE EXHAUSTED: Level sudah diuji 4x (batas maksimal @eliz883 adalah 2x pantulan)."
       ]
     },
     {
-      "timestamp": "2026-12-26T14:27:54.627Z",
+      "timestamp": "2026-12-26T19:02:03.718Z",
       "symbol": "ARB",
-      "price": 0.1064,
-      "setup": "ELIZ_FIB_075_BOUNCE",
+      "price": 0.1053,
+      "setup": "LIQUIDITY_SWEEP_RECLAIM",
       "direction": "LONG",
       "status": "APPROVED_TRIGGER",
       "reasons": [
@@ -101,9 +101,9 @@
       ]
     },
     {
-      "timestamp": "2026-12-26T14:27:54.628Z",
+      "timestamp": "2026-12-26T19:02:03.718Z",
       "symbol": "SUI",
-      "price": 0.5704,
+      "price": 0.5732,
       "setup": "LIQUIDITY_SWEEP_RECLAIM",
       "direction": "LONG",
       "status": "REJECTED_BY_GATE",

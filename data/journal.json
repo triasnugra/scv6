@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T21:15:09.108Z",
+  "updatedAt": "2026-12-26T01:20:10.099Z",
   "stats": {
     "totalClosed": 88,
     "wins": 7,
@@ -21,13 +21,13 @@
       "entryLow": 41.4345,
       "entryHigh": 41.47,
       "initialStopLoss": 41.3279,
-      "stopLoss": 41.3279,
+      "stopLoss": 41.45225,
       "tp1": 41.7542,
       "tp2": 42.7813,
       "rr": 9.23,
       "stopDistancePct": 0.34,
-      "tp1Hit": false,
-      "lastCheckedPrice": 41.47,
+      "tp1Hit": true,
+      "lastCheckedPrice": 42.26,
       "sizing": {
         "baseEquityUsdt": 1000,
         "riskAmountUsdt": 10,

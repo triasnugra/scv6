@@ -1,147 +1,117 @@
 {
   "engine": "ELIZ-SCALP // HYDRO ENGINE v1.0",
   "methodology": "@eliz883 Liquidity Sweeps, Triggers, Custom Fibs (0.25/0.5/0.75) & Orderbook Confluence",
-  "lastUpdatedUtc": "2026-12-28T00:40:46.175Z",
+  "lastUpdatedUtc": "2026-12-28T07:27:25.942Z",
   "marketRegime": {
-    "btcPrice": 49136.47,
+    "btcPrice": 47887.65,
     "btcRangeHigh": 50704.68,
-    "btcRangeLow": 44640.09,
-    "btcRelativePos": 0.741,
+    "btcRangeLow": 44836.09,
+    "btcRelativePos": 0.52,
     "regime": "CHOPPY_RANGE",
     "altcoinBias": "ALTCOIN_RANGE_EXTREMES_ONLY"
   },
   "summary": {
     "scannedCount": 10,
-    "approvedTriggersCount": 8,
-    "waitOrRejectedCount": 2
+    "approvedTriggersCount": 2,
+    "waitOrRejectedCount": 8
   },
   "assets": [
     {
       "symbol": "BTC",
       "pair": "BTCUSDT",
       "category": "MAJOR",
-      "price": 49136.47,
-      "timestamp": "2026-12-28T00:40:46.172Z",
+      "price": 47887.65,
+      "timestamp": "2026-12-28T07:27:25.900Z",
       "structure": {
         "range1hHigh": 50419.29,
-        "range1hLow": 48688,
-        "relativePosition": 0.343,
+        "range1hLow": 48101.21,
+        "relativePosition": 0.128,
         "inNoTradeMidRange": false,
-        "mondayHigh": 49298,
-        "mondayLow": 49029.14,
-        "fib075": 49120.82,
-        "fib0786": 49058.5,
-        "ema20_1h": 49648.14,
-        "ema50_1h": 49490.42,
-        "supportTaps": 2,
-        "resistanceTaps": 4
+        "mondayHigh": 49442.39,
+        "mondayLow": 47745,
+        "fib075": 48680.73,
+        "fib0786": 48597.28,
+        "ema20_1h": 49012.32,
+        "ema50_1h": 49227.82,
+        "supportTaps": 1,
+        "resistanceTaps": 3
       },
       "liquidity": {
         "primaryExchange": "BINANCE",
         "bidWall": {
-          "price": 49132.24,
-          "usd": 225636,
-          "strength": 30
+          "price": 47887.39,
+          "usd": 374480,
+          "strength": 33.3
         },
         "askWall": {
-          "price": 49140.66,
-          "usd": 393196,
-          "strength": 28.3
+          "price": 47891.01,
+          "usd": 103196,
+          "strength": 34.8
         },
-        "imbalanceRatio": 0.55,
+        "imbalanceRatio": 3.72,
         "fundingRatePct": 0,
         "openInterestUsd": 0,
-        "volumeSpike15m": 1.32,
+        "volumeSpike15m": 3.01,
         "venuesActive": {
           "bybit": false,
           "binance": true,
           "hyperliquid": true,
           "hlFundingRate": 0.0000125,
-          "hlOpenInterestUsd": 2522293131.25536
+          "hlOpenInterestUsd": 2429200113.9315
         }
       },
-      "candidateSetup": {
-        "direction": "LONG",
-        "setupCode": "ELIZ_FIB_075_BOUNCE",
-        "setupName": "Eliz Custom Fib 0.75 Retest Bounce (Long)",
-        "entryLow": 49120.82,
-        "entryHigh": 49136.47,
-        "stopLoss": 48911.32,
-        "tp1": 49553.65,
-        "tp2": 49986.47,
-        "rr": 3.78,
-        "stopDistancePct": 0.46,
-        "zoneTaps": 2,
-        "confidenceScore": 88,
-        "confluences": [
-          "Retest Zona Custom Fib 0.75 (49120.82)",
-          "Invalidasi Ketat di bawah Fib 0.786 (49058.5)",
-          "Bid Wall Support $225,636"
-        ]
-      },
+      "candidateSetup": null,
       "gate": {
-        "approved": true,
-        "status": "APPROVED_TRIGGER",
+        "approved": false,
+        "status": "WAIT_NO_TRIGGER",
         "reasons": [
-          "Semua kriteria Trigger, Invalidation ketat, R:R, & Likuiditas @eliz883 terpenuhi."
+          "Belum ada Trigger Sweep/Flip/Fib 0.75 terkonfirmasi. @eliz883: Jangan menebak pasar, tunggu harga menjemput level."
         ],
-        "positionSizing": {
-          "baseEquityUsdt": 1000,
-          "riskAmountUsdt": 10,
-          "notionalSizeUsdt": 2173.91,
-          "suggestedIsolatedLeverage": "5x",
-          "executionPlan": "Entry 49120.82 - 49136.47 | SL 48911.32 (-0.46%) | TP1 49553.65 (Close 60%, geser SL ke Break-Even) | TP2 49986.47"
-        }
-      },
-      "aiReview": {
-        "mode": "DETERMINISTIC_QUANT_ONLY",
-        "aiVerdict": "EXECUTE",
-        "confidence": 88,
-        "tacticalNote": "Tervalidasi otomatis oleh aturan kuantitatif @eliz883 (Sweep/Fib/EMA + Orderbook Wall + Strict Gate). Set GEMINI_API_KEY di GitHub Secrets untuk narasi AI tambahan."
+        "positionSizing": null
       }
     },
     {
       "symbol": "ETH",
       "pair": "ETHUSDT",
       "category": "MAJOR",
-      "price": 1574.48,
-      "timestamp": "2026-12-28T00:40:46.173Z",
+      "price": 1532,
+      "timestamp": "2026-12-28T07:27:25.901Z",
       "structure": {
         "range1hHigh": 1617.99,
-        "range1hLow": 1552.07,
-        "relativePosition": 0.408,
-        "inNoTradeMidRange": true,
-        "mondayHigh": 1581.19,
-        "mondayLow": 1572.29,
-        "fib075": 1568.55,
-        "fib0786": 1566.18,
-        "ema20_1h": 1589.19,
-        "ema50_1h": 1583.22,
-        "supportTaps": 2,
-        "resistanceTaps": 3
+        "range1hLow": 1541.58,
+        "relativePosition": 0.103,
+        "inNoTradeMidRange": false,
+        "mondayHigh": 1583.89,
+        "mondayLow": 1527.24,
+        "fib075": 1560.68,
+        "fib0786": 1557.93,
+        "ema20_1h": 1571.22,
+        "ema50_1h": 1576.24,
+        "supportTaps": 0,
+        "resistanceTaps": 2
       },
       "liquidity": {
         "primaryExchange": "BINANCE",
         "bidWall": {
-          "price": 1574.14,
-          "usd": 45217,
-          "strength": 11.4
+          "price": 1531.99,
+          "usd": 129955,
+          "strength": 12.6
         },
         "askWall": {
-          "price": 1574.49,
-          "usd": 118854,
-          "strength": 18.2
+          "price": 1532.32,
+          "usd": 41284,
+          "strength": 10.4
         },
-        "imbalanceRatio": 0.59,
+        "imbalanceRatio": 2.65,
         "fundingRatePct": 0,
         "openInterestUsd": 0,
-        "volumeSpike15m": 0.69,
+        "volumeSpike15m": 3.15,
         "venuesActive": {
           "bybit": false,
           "binance": true,
           "hyperliquid": true,
-          "hlFundingRate": -0.0000076424,
-          "hlOpenInterestUsd": 1033508503.7317603
+          "hlFundingRate": 0.0000041487,
+          "hlOpenInterestUsd": 1006564298.4460807
         }
       },
       "candidateSetup": null,
@@ -158,140 +128,112 @@
       "symbol": "SOL",
       "pair": "SOLUSDT",
       "category": "MAJOR",
-      "price": 59.64,
-      "timestamp": "2026-12-28T00:40:46.173Z",
+      "price": 58.23,
+      "timestamp": "2026-12-28T07:27:25.901Z",
       "structure": {
-        "range1hHigh": 61.56,
-        "range1hLow": 59.22,
-        "relativePosition": 0.244,
+        "range1hHigh": 61.34,
+        "range1hLow": 58.78,
+        "relativePosition": 0.074,
         "inNoTradeMidRange": false,
-        "mondayHigh": 59.79,
-        "mondayLow": 59.49,
-        "fib075": 59.805,
-        "fib0786": 59.7208,
-        "ema20_1h": 60.318,
-        "ema50_1h": 60.343,
+        "mondayHigh": 60.12,
+        "mondayLow": 58.09,
+        "fib075": 59.42,
+        "fib0786": 59.3278,
+        "ema20_1h": 59.6672,
+        "ema50_1h": 60.0308,
         "supportTaps": 1,
         "resistanceTaps": 3
       },
       "liquidity": {
         "primaryExchange": "BINANCE",
         "bidWall": {
-          "price": 59.4,
-          "usd": 227464,
-          "strength": 5.4
+          "price": 58,
+          "usd": 761797,
+          "strength": 11.1
         },
         "askWall": {
-          "price": 59.89,
-          "usd": 329777,
-          "strength": 8.2
+          "price": 58.48,
+          "usd": 224819,
+          "strength": 7
         },
-        "imbalanceRatio": 1.07,
+        "imbalanceRatio": 2.17,
         "fundingRatePct": 0,
         "openInterestUsd": 0,
-        "volumeSpike15m": 1,
+        "volumeSpike15m": 4.25,
         "venuesActive": {
           "bybit": false,
           "binance": true,
           "hyperliquid": true,
-          "hlFundingRate": -0.0000160743,
-          "hlOpenInterestUsd": 297337253.51619995
+          "hlFundingRate": -0.0000099131,
+          "hlOpenInterestUsd": 282669156.51624
         }
       },
-      "candidateSetup": {
-        "direction": "LONG",
-        "setupCode": "LIQUIDITY_SWEEP_RECLAIM",
-        "setupName": "Range Low Demand Reaction (Long)",
-        "entryLow": 59.5577,
-        "entryHigh": 59.64,
-        "stopLoss": 59.3109,
-        "tp1": 60.2982,
-        "tp2": 61.3753,
-        "rr": 5.27,
-        "stopDistancePct": 0.55,
-        "zoneTaps": 1,
-        "confidenceScore": 75,
-        "confluences": [
-          "Whale Bid Wall $227,464 (5.4x)"
-        ]
-      },
+      "candidateSetup": null,
       "gate": {
-        "approved": true,
-        "status": "APPROVED_TRIGGER",
+        "approved": false,
+        "status": "WAIT_NO_TRIGGER",
         "reasons": [
-          "Semua kriteria Trigger, Invalidation ketat, R:R, & Likuiditas @eliz883 terpenuhi."
+          "Belum ada Trigger Sweep/Flip/Fib 0.75 terkonfirmasi. @eliz883: Jangan menebak pasar, tunggu harga menjemput level."
         ],
-        "positionSizing": {
-          "baseEquityUsdt": 1000,
-          "riskAmountUsdt": 10,
-          "notionalSizeUsdt": 1818.18,
-          "suggestedIsolatedLeverage": "4x",
-          "executionPlan": "Entry 59.5577 - 59.64 | SL 59.3109 (-0.55%) | TP1 60.2982 (Close 60%, geser SL ke Break-Even) | TP2 61.3753"
-        }
-      },
-      "aiReview": {
-        "mode": "DETERMINISTIC_QUANT_ONLY",
-        "aiVerdict": "EXECUTE",
-        "confidence": 75,
-        "tacticalNote": "Tervalidasi otomatis oleh aturan kuantitatif @eliz883 (Sweep/Fib/EMA + Orderbook Wall + Strict Gate). Set GEMINI_API_KEY di GitHub Secrets untuk narasi AI tambahan."
+        "positionSizing": null
       }
     },
     {
       "symbol": "PEPE",
       "pair": "PEPEUSDT",
       "category": "SCALP_FAV",
-      "price": 0.00000377,
-      "timestamp": "2026-12-28T00:40:46.173Z",
+      "price": 0.00000375,
+      "timestamp": "2026-12-28T07:27:25.901Z",
       "structure": {
-        "range1hHigh": 0.00000398,
-        "range1hLow": 0.00000371,
-        "relativePosition": 0.185,
+        "range1hHigh": 0.00000392,
+        "range1hLow": 0.0000037,
+        "relativePosition": 0.227,
         "inNoTradeMidRange": false,
-        "mondayHigh": 0.00000377,
-        "mondayLow": 0.00000374,
-        "fib075": 0.00000378,
-        "fib0786": 0.00000377,
-        "ema20_1h": 0.0000038,
-        "ema50_1h": 0.00000384,
-        "supportTaps": 1,
-        "resistanceTaps": 3
+        "mondayHigh": 0.00000381,
+        "mondayLow": 0.0000037,
+        "fib075": 0.00000376,
+        "fib0786": 0.00000375,
+        "ema20_1h": 0.00000378,
+        "ema50_1h": 0.00000381,
+        "supportTaps": 2,
+        "resistanceTaps": 5
       },
       "liquidity": {
         "primaryExchange": "BINANCE",
         "bidWall": null,
         "askWall": {
-          "price": 0.0000039,
-          "usd": 236805,
-          "strength": 3.6
+          "price": 0.00000378,
+          "usd": 156428,
+          "strength": 2.5
         },
-        "imbalanceRatio": 1.3,
+        "imbalanceRatio": 1.24,
         "fundingRatePct": 0,
         "openInterestUsd": 0,
-        "volumeSpike15m": 0.6,
+        "volumeSpike15m": 2.43,
         "venuesActive": {
           "bybit": false,
           "binance": true,
           "hyperliquid": true,
-          "hlFundingRate": -0.0000293823,
-          "hlOpenInterestUsd": 14333009.579848
+          "hlFundingRate": -0.0000011025,
+          "hlOpenInterestUsd": 14216252.074512
         }
       },
       "candidateSetup": {
         "direction": "LONG",
         "setupCode": "ELIZ_FIB_075_BOUNCE",
         "setupName": "Eliz Custom Fib 0.75 Retest Bounce (Long)",
-        "entryLow": 0.00000378,
-        "entryHigh": 0.00000377,
-        "stopLoss": 0.00000374,
-        "tp1": 0.00000384,
-        "tp2": 0.00000391,
-        "rr": 5.36,
-        "stopDistancePct": 0.71,
-        "zoneTaps": 1,
+        "entryLow": 0.00000376,
+        "entryHigh": 0.00000375,
+        "stopLoss": 0.00000371,
+        "tp1": 0.00000381,
+        "tp2": 0.00000386,
+        "rr": 3.07,
+        "stopDistancePct": 1,
+        "zoneTaps": 2,
         "confidenceScore": 82,
         "confluences": [
-          "Retest Zona Custom Fib 0.75 (0.00000378)",
-          "Invalidasi Ketat di bawah Fib 0.786 (0.00000377)"
+          "Retest Zona Custom Fib 0.75 (0.00000376)",
+          "Invalidasi Ketat di bawah Fib 0.786 (0.00000375)"
         ]
       },
       "gate": {
@@ -303,9 +245,9 @@
         "positionSizing": {
           "baseEquityUsdt": 1000,
           "riskAmountUsdt": 10,
-          "notionalSizeUsdt": 1408.45,
-          "suggestedIsolatedLeverage": "3x",
-          "executionPlan": "Entry 0.00000378 - 0.00000377 | SL 0.00000374 (-0.71%) | TP1 0.00000384 (Close 60%, geser SL ke Break-Even) | TP2 0.00000391"
+          "notionalSizeUsdt": 1000,
+          "suggestedIsolatedLeverage": "2x",
+          "executionPlan": "Entry 0.00000376 - 0.00000375 | SL 0.00000371 (-1%) | TP1 0.00000381 (Close 60%, geser SL ke Break-Even) | TP2 0.00000386"
         }
       },
       "aiReview": {
@@ -319,62 +261,170 @@
       "symbol": "INJ",
       "pair": "INJUSDT",
       "category": "SCALP_FAV",
-      "price": 5.035,
-      "timestamp": "2026-12-28T00:40:46.173Z",
+      "price": 4.875,
+      "timestamp": "2026-12-28T07:27:25.901Z",
       "structure": {
-        "range1hHigh": 5.306,
-        "range1hLow": 5.01,
-        "relativePosition": 0.193,
+        "range1hHigh": 5.281,
+        "range1hLow": 4.907,
+        "relativePosition": 0.048,
         "inNoTradeMidRange": false,
         "mondayHigh": 5.078,
-        "mondayLow": 5.03,
-        "fib075": 5.084,
-        "fib0786": 5.0733,
-        "ema20_1h": 5.128,
-        "ema50_1h": 5.1472,
+        "mondayLow": 4.853,
+        "fib075": 5.0005,
+        "fib0786": 4.987,
+        "ema20_1h": 5.0415,
+        "ema50_1h": 5.1017,
+        "supportTaps": 0,
+        "resistanceTaps": 2
+      },
+      "liquidity": {
+        "primaryExchange": "BINANCE",
+        "bidWall": {
+          "price": 4.834,
+          "usd": 27620,
+          "strength": 5.6
+        },
+        "askWall": {
+          "price": 4.889,
+          "usd": 27388,
+          "strength": 7.1
+        },
+        "imbalanceRatio": 1.22,
+        "fundingRatePct": 0,
+        "openInterestUsd": 0,
+        "volumeSpike15m": 2.07,
+        "venuesActive": {
+          "bybit": false,
+          "binance": true,
+          "hyperliquid": true,
+          "hlFundingRate": -0.0000199788,
+          "hlOpenInterestUsd": 2190560.7907999996
+        }
+      },
+      "candidateSetup": null,
+      "gate": {
+        "approved": false,
+        "status": "WAIT_NO_TRIGGER",
+        "reasons": [
+          "Belum ada Trigger Sweep/Flip/Fib 0.75 terkonfirmasi. @eliz883: Jangan menebak pasar, tunggu harga menjemput level."
+        ],
+        "positionSizing": null
+      }
+    },
+    {
+      "symbol": "LTC",
+      "pair": "LTCUSDT",
+      "category": "SCALP_FAV",
+      "price": 40.52,
+      "timestamp": "2026-12-28T07:27:25.901Z",
+      "structure": {
+        "range1hHigh": 42.98,
+        "range1hLow": 41.13,
+        "relativePosition": 0.011,
+        "inNoTradeMidRange": false,
+        "mondayHigh": 41.89,
+        "mondayLow": 40.39,
+        "fib075": 41.5925,
+        "fib0786": 41.5259,
+        "ema20_1h": 41.7785,
+        "ema50_1h": 41.9935,
+        "supportTaps": 0,
+        "resistanceTaps": 2
+      },
+      "liquidity": {
+        "primaryExchange": "BINANCE",
+        "bidWall": {
+          "price": 40.36,
+          "usd": 26252,
+          "strength": 4
+        },
+        "askWall": {
+          "price": 41.02,
+          "usd": 20728,
+          "strength": 4
+        },
+        "imbalanceRatio": 1.26,
+        "fundingRatePct": 0,
+        "openInterestUsd": 0,
+        "volumeSpike15m": 4.56,
+        "venuesActive": {
+          "bybit": false,
+          "binance": true,
+          "hyperliquid": true,
+          "hlFundingRate": -0.0000087062,
+          "hlOpenInterestUsd": 13017759.62676
+        }
+      },
+      "candidateSetup": null,
+      "gate": {
+        "approved": false,
+        "status": "WAIT_NO_TRIGGER",
+        "reasons": [
+          "Belum ada Trigger Sweep/Flip/Fib 0.75 terkonfirmasi. @eliz883: Jangan menebak pasar, tunggu harga menjemput level."
+        ],
+        "positionSizing": null
+      }
+    },
+    {
+      "symbol": "TRB",
+      "pair": "TRBUSDT",
+      "category": "SCALP_FAV",
+      "price": 11.78,
+      "timestamp": "2026-12-28T07:27:25.939Z",
+      "structure": {
+        "range1hHigh": 12.35,
+        "range1hLow": 11.8,
+        "relativePosition": 0.164,
+        "inNoTradeMidRange": false,
+        "mondayHigh": 12.04,
+        "mondayLow": 11.72,
+        "fib075": 11.9375,
+        "fib0786": 11.9177,
+        "ema20_1h": 11.993,
+        "ema50_1h": 12.086,
         "supportTaps": 1,
         "resistanceTaps": 2
       },
       "liquidity": {
         "primaryExchange": "BINANCE",
         "bidWall": {
-          "price": 5.029,
-          "usd": 27793,
-          "strength": 5.3
+          "price": 11.7,
+          "usd": 73094,
+          "strength": 15.8
         },
         "askWall": {
-          "price": 5.05,
-          "usd": 27041,
-          "strength": 7.9
+          "price": 12.12,
+          "usd": 5009,
+          "strength": 2.7
         },
-        "imbalanceRatio": 1.47,
+        "imbalanceRatio": 2.99,
         "fundingRatePct": 0,
         "openInterestUsd": 0,
-        "volumeSpike15m": 4.16,
+        "volumeSpike15m": 11.33,
         "venuesActive": {
           "bybit": false,
           "binance": true,
           "hyperliquid": true,
-          "hlFundingRate": -0.000016366,
-          "hlOpenInterestUsd": 2328682.8552
+          "hlFundingRate": 0.0000125,
+          "hlOpenInterestUsd": 321594.1344
         }
       },
       "candidateSetup": {
         "direction": "LONG",
         "setupCode": "LIQUIDITY_SWEEP_RECLAIM",
         "setupName": "Range Low Demand Reaction (Long)",
-        "entryLow": 5.0316,
-        "entryHigh": 5.035,
-        "stopLoss": 5.0215,
-        "tp1": 5.0621,
-        "tp2": 5.2901,
-        "rr": 18.83,
-        "stopDistancePct": 0.27,
+        "entryLow": 11.7556,
+        "entryHigh": 11.78,
+        "stopLoss": 11.6824,
+        "tp1": 11.9751,
+        "tp2": 12.1079,
+        "rr": 3.36,
+        "stopDistancePct": 0.83,
         "zoneTaps": 1,
         "confidenceScore": 82,
         "confluences": [
-          "Whale Bid Wall $27,793 (5.3x)",
-          "Volume Absorption Spike (4.16x)"
+          "Whale Bid Wall $73,094 (15.8x)",
+          "Volume Absorption Spike (11.33x)"
         ]
       },
       "gate": {
@@ -386,9 +436,9 @@
         "positionSizing": {
           "baseEquityUsdt": 1000,
           "riskAmountUsdt": 10,
-          "notionalSizeUsdt": 3703.7,
-          "suggestedIsolatedLeverage": "8x",
-          "executionPlan": "Entry 5.0316 - 5.035 | SL 5.0215 (-0.27%) | TP1 5.0621 (Close 60%, geser SL ke Break-Even) | TP2 5.2901"
+          "notionalSizeUsdt": 1204.82,
+          "suggestedIsolatedLeverage": "3x",
+          "executionPlan": "Entry 11.7556 - 11.78 | SL 11.6824 (-0.83%) | TP1 11.9751 (Close 60%, geser SL ke Break-Even) | TP2 12.1079"
         }
       },
       "aiReview": {
@@ -399,407 +449,165 @@
       }
     },
     {
-      "symbol": "LTC",
-      "pair": "LTCUSDT",
+      "symbol": "HBAR",
+      "pair": "HBARUSDT",
       "category": "SCALP_FAV",
-      "price": 41.7,
-      "timestamp": "2026-12-28T00:40:46.173Z",
+      "price": 0.0449,
+      "timestamp": "2026-12-28T07:27:25.939Z",
       "structure": {
-        "range1hHigh": 42.98,
-        "range1hLow": 41.39,
-        "relativePosition": 0.289,
+        "range1hHigh": 0.04785,
+        "range1hLow": 0.04527,
+        "relativePosition": 0.035,
         "inNoTradeMidRange": false,
-        "mondayHigh": 41.89,
-        "mondayLow": 41.67,
-        "fib075": 41.7875,
-        "fib0786": 41.7303,
-        "ema20_1h": 42.2086,
-        "ema50_1h": 42.186,
-        "supportTaps": 3,
-        "resistanceTaps": 2
-      },
-      "liquidity": {
-        "primaryExchange": "BINANCE",
-        "bidWall": {
-          "price": 41.62,
-          "usd": 27827,
-          "strength": 4.6
-        },
-        "askWall": {
-          "price": 41.81,
-          "usd": 21560,
-          "strength": 3.4
-        },
-        "imbalanceRatio": 0.98,
-        "fundingRatePct": 0,
-        "openInterestUsd": 0,
-        "volumeSpike15m": 0.59,
-        "venuesActive": {
-          "bybit": false,
-          "binance": true,
-          "hyperliquid": true,
-          "hlFundingRate": -0.0000268441,
-          "hlOpenInterestUsd": 13489555.83768
-        }
-      },
-      "candidateSetup": {
-        "direction": "LONG",
-        "setupCode": "LIQUIDITY_SWEEP_RECLAIM",
-        "setupName": "Range Low Demand Reaction (Long)",
-        "entryLow": 41.67,
-        "entryHigh": 41.7,
-        "stopLoss": 41.5576,
-        "tp1": 41.9849,
-        "tp2": 42.8511,
-        "rr": 8.08,
-        "stopDistancePct": 0.34,
-        "zoneTaps": 3,
-        "confidenceScore": 75,
-        "confluences": [
-          "Whale Bid Wall $27,827 (4.6x)"
-        ]
-      },
-      "gate": {
-        "approved": false,
-        "status": "REJECTED_BY_GATE",
-        "reasons": [
-          "ZONE EXHAUSTED: Level sudah diuji 3x (batas maksimal @eliz883 adalah 2x pantulan)."
-        ],
-        "positionSizing": {
-          "baseEquityUsdt": 1000,
-          "riskAmountUsdt": 10,
-          "notionalSizeUsdt": 2941.18,
-          "suggestedIsolatedLeverage": "6x",
-          "executionPlan": "Entry 41.67 - 41.7 | SL 41.5576 (-0.34%) | TP1 41.9849 (Close 60%, geser SL ke Break-Even) | TP2 42.8511"
-        }
-      }
-    },
-    {
-      "symbol": "TRB",
-      "pair": "TRBUSDT",
-      "category": "SCALP_FAV",
-      "price": 11.98,
-      "timestamp": "2026-12-28T00:40:46.173Z",
-      "structure": {
-        "range1hHigh": 12.35,
-        "range1hLow": 11.89,
-        "relativePosition": 0.261,
-        "inNoTradeMidRange": false,
-        "mondayHigh": 12.04,
-        "mondayLow": 11.96,
-        "fib075": 12.005,
-        "fib0786": 11.9884,
-        "ema20_1h": 12.1168,
-        "ema50_1h": 12.155,
-        "supportTaps": 1,
+        "mondayHigh": 0.04658,
+        "mondayLow": 0.0447,
+        "fib075": 0.04591,
+        "fib0786": 0.04582,
+        "ema20_1h": 0.0462,
+        "ema50_1h": 0.04654,
+        "supportTaps": 0,
         "resistanceTaps": 3
       },
       "liquidity": {
         "primaryExchange": "BINANCE",
         "bidWall": {
-          "price": 11.7,
-          "usd": 71538,
+          "price": 0.0445,
+          "usd": 193994,
           "strength": 18.2
         },
         "askWall": {
-          "price": 12.25,
-          "usd": 5741,
-          "strength": 3.4
+          "price": 0.0457,
+          "usd": 117219,
+          "strength": 16.7
         },
-        "imbalanceRatio": 2.25,
+        "imbalanceRatio": 1.48,
         "fundingRatePct": 0,
         "openInterestUsd": 0,
-        "volumeSpike15m": 0.61,
+        "volumeSpike15m": 6.15,
         "venuesActive": {
           "bybit": false,
           "binance": true,
           "hyperliquid": true,
-          "hlFundingRate": 0.0000125,
-          "hlOpenInterestUsd": 326788.15796
+          "hlFundingRate": -0.0000042685,
+          "hlOpenInterestUsd": 3805777.867864
         }
       },
-      "candidateSetup": {
-        "direction": "LONG",
-        "setupCode": "LIQUIDITY_SWEEP_RECLAIM",
-        "setupName": "Range Low Demand Reaction (Long)",
-        "entryLow": 11.9701,
-        "entryHigh": 11.98,
-        "stopLoss": 11.9403,
-        "tp1": 12.0595,
-        "tp2": 12.2378,
-        "rr": 6.48,
-        "stopDistancePct": 0.33,
-        "zoneTaps": 1,
-        "confidenceScore": 75,
-        "confluences": [
-          "Whale Bid Wall $71,538 (18.2x)"
-        ]
-      },
+      "candidateSetup": null,
       "gate": {
-        "approved": true,
-        "status": "APPROVED_TRIGGER",
+        "approved": false,
+        "status": "WAIT_NO_TRIGGER",
         "reasons": [
-          "Semua kriteria Trigger, Invalidation ketat, R:R, & Likuiditas @eliz883 terpenuhi."
+          "Belum ada Trigger Sweep/Flip/Fib 0.75 terkonfirmasi. @eliz883: Jangan menebak pasar, tunggu harga menjemput level."
         ],
-        "positionSizing": {
-          "baseEquityUsdt": 1000,
-          "riskAmountUsdt": 10,
-          "notionalSizeUsdt": 3030.3,
-          "suggestedIsolatedLeverage": "7x",
-          "executionPlan": "Entry 11.9701 - 11.98 | SL 11.9403 (-0.33%) | TP1 12.0595 (Close 60%, geser SL ke Break-Even) | TP2 12.2378"
-        }
-      },
-      "aiReview": {
-        "mode": "DETERMINISTIC_QUANT_ONLY",
-        "aiVerdict": "EXECUTE",
-        "confidence": 75,
-        "tacticalNote": "Tervalidasi otomatis oleh aturan kuantitatif @eliz883 (Sweep/Fib/EMA + Orderbook Wall + Strict Gate). Set GEMINI_API_KEY di GitHub Secrets untuk narasi AI tambahan."
-      }
-    },
-    {
-      "symbol": "HBAR",
-      "pair": "HBARUSDT",
-      "category": "SCALP_FAV",
-      "price": 0.04622,
-      "timestamp": "2026-12-28T00:40:46.173Z",
-      "structure": {
-        "range1hHigh": 0.04785,
-        "range1hLow": 0.04592,
-        "relativePosition": 0.259,
-        "inNoTradeMidRange": false,
-        "mondayHigh": 0.04645,
-        "mondayLow": 0.04611,
-        "fib075": 0.0464,
-        "fib0786": 0.04633,
-        "ema20_1h": 0.04684,
-        "ema50_1h": 0.04684,
-        "supportTaps": 2,
-        "resistanceTaps": 4
-      },
-      "liquidity": {
-        "primaryExchange": "BINANCE",
-        "bidWall": {
-          "price": 0.04579,
-          "usd": 109071,
-          "strength": 16.5
-        },
-        "askWall": {
-          "price": 0.04663,
-          "usd": 116722,
-          "strength": 21.2
-        },
-        "imbalanceRatio": 1.18,
-        "fundingRatePct": 0,
-        "openInterestUsd": 0,
-        "volumeSpike15m": 1.21,
-        "venuesActive": {
-          "bybit": false,
-          "binance": true,
-          "hyperliquid": true,
-          "hlFundingRate": 0.0000125,
-          "hlOpenInterestUsd": 3897784.648264
-        }
-      },
-      "candidateSetup": {
-        "direction": "LONG",
-        "setupCode": "LIQUIDITY_SWEEP_RECLAIM",
-        "setupName": "Range Low Demand Reaction (Long)",
-        "entryLow": 0.04611,
-        "entryHigh": 0.04622,
-        "stopLoss": 0.04572,
-        "tp1": 0.04697,
-        "tp2": 0.04782,
-        "rr": 3.2,
-        "stopDistancePct": 1.08,
-        "zoneTaps": 2,
-        "confidenceScore": 75,
-        "confluences": [
-          "Whale Bid Wall $109,071 (16.5x)"
-        ]
-      },
-      "gate": {
-        "approved": true,
-        "status": "APPROVED_TRIGGER",
-        "reasons": [
-          "Semua kriteria Trigger, Invalidation ketat, R:R, & Likuiditas @eliz883 terpenuhi."
-        ],
-        "positionSizing": {
-          "baseEquityUsdt": 1000,
-          "riskAmountUsdt": 10,
-          "notionalSizeUsdt": 925.93,
-          "suggestedIsolatedLeverage": "2x",
-          "executionPlan": "Entry 0.04611 - 0.04622 | SL 0.04572 (-1.08%) | TP1 0.04697 (Close 60%, geser SL ke Break-Even) | TP2 0.04782"
-        }
-      },
-      "aiReview": {
-        "mode": "DETERMINISTIC_QUANT_ONLY",
-        "aiVerdict": "EXECUTE",
-        "confidence": 75,
-        "tacticalNote": "Tervalidasi otomatis oleh aturan kuantitatif @eliz883 (Sweep/Fib/EMA + Orderbook Wall + Strict Gate). Set GEMINI_API_KEY di GitHub Secrets untuk narasi AI tambahan."
+        "positionSizing": null
       }
     },
     {
       "symbol": "ARB",
       "pair": "ARBUSDT",
       "category": "ALT",
-      "price": 0.1003,
-      "timestamp": "2026-12-28T00:40:46.173Z",
+      "price": 0.0965,
+      "timestamp": "2026-12-28T07:27:25.939Z",
       "structure": {
-        "range1hHigh": 0.1102,
-        "range1hLow": 0.1,
-        "relativePosition": 0.108,
+        "range1hHigh": 0.1072,
+        "range1hLow": 0.0975,
+        "relativePosition": 0.01,
         "inNoTradeMidRange": false,
         "mondayHigh": 0.1012,
-        "mondayLow": 0.1003,
-        "fib075": 0.10255,
-        "fib0786": 0.10218,
-        "ema20_1h": 0.10323,
-        "ema50_1h": 0.10463,
-        "supportTaps": 0,
-        "resistanceTaps": 2
-      },
-      "liquidity": {
-        "primaryExchange": "BINANCE",
-        "bidWall": {
-          "price": 0.1001,
-          "usd": 26099,
-          "strength": 3.9
-        },
-        "askWall": {
-          "price": 0.1007,
-          "usd": 19024,
-          "strength": 4.9
-        },
-        "imbalanceRatio": 1.72,
-        "fundingRatePct": 0,
-        "openInterestUsd": 0,
-        "volumeSpike15m": 0.57,
-        "venuesActive": {
-          "bybit": false,
-          "binance": true,
-          "hyperliquid": true,
-          "hlFundingRate": 0.0000062781,
-          "hlOpenInterestUsd": 4352419.978031999
-        }
-      },
-      "candidateSetup": {
-        "direction": "LONG",
-        "setupCode": "LIQUIDITY_SWEEP_RECLAIM",
-        "setupName": "Range Low Demand Reaction (Long)",
-        "entryLow": 0.1003,
-        "entryHigh": 0.1003,
-        "stopLoss": 0.09995,
-        "tp1": 0.101,
-        "tp2": 0.10987,
-        "rr": 27.33,
-        "stopDistancePct": 0.35,
-        "zoneTaps": 0,
-        "confidenceScore": 75,
-        "confluences": [
-          "Whale Bid Wall $26,099 (3.9x)"
-        ]
-      },
-      "gate": {
-        "approved": true,
-        "status": "APPROVED_TRIGGER",
-        "reasons": [
-          "Semua kriteria Trigger, Invalidation ketat, R:R, & Likuiditas @eliz883 terpenuhi."
-        ],
-        "positionSizing": {
-          "baseEquityUsdt": 1000,
-          "riskAmountUsdt": 10,
-          "notionalSizeUsdt": 2857.14,
-          "suggestedIsolatedLeverage": "6x",
-          "executionPlan": "Entry 0.1003 - 0.1003 | SL 0.09995 (-0.35%) | TP1 0.101 (Close 60%, geser SL ke Break-Even) | TP2 0.10987"
-        }
-      },
-      "aiReview": {
-        "mode": "DETERMINISTIC_QUANT_ONLY",
-        "aiVerdict": "EXECUTE",
-        "confidence": 75,
-        "tacticalNote": "Tervalidasi otomatis oleh aturan kuantitatif @eliz883 (Sweep/Fib/EMA + Orderbook Wall + Strict Gate). Set GEMINI_API_KEY di GitHub Secrets untuk narasi AI tambahan."
-      }
-    },
-    {
-      "symbol": "SUI",
-      "pair": "SUIUSDT",
-      "category": "ALT",
-      "price": 0.5623,
-      "timestamp": "2026-12-28T00:40:46.174Z",
-      "structure": {
-        "range1hHigh": 0.5919,
-        "range1hLow": 0.559,
-        "relativePosition": 0.158,
-        "inNoTradeMidRange": false,
-        "mondayHigh": 0.5653,
-        "mondayLow": 0.5612,
-        "fib075": 0.56723,
-        "fib0786": 0.56604,
-        "ema20_1h": 0.57055,
-        "ema50_1h": 0.57294,
+        "mondayLow": 0.0958,
+        "fib075": 0.09992,
+        "fib0786": 0.09958,
+        "ema20_1h": 0.10079,
+        "ema50_1h": 0.10313,
         "supportTaps": 0,
         "resistanceTaps": 3
       },
       "liquidity": {
         "primaryExchange": "BINANCE",
         "bidWall": {
-          "price": 0.5581,
-          "usd": 136396,
-          "strength": 10.3
+          "price": 0.095,
+          "usd": 78132,
+          "strength": 7.4
         },
         "askWall": {
-          "price": 0.5649,
-          "usd": 146796,
-          "strength": 13.2
+          "price": 0.0969,
+          "usd": 16274,
+          "strength": 6.3
         },
-        "imbalanceRatio": 1.17,
+        "imbalanceRatio": 4.08,
         "fundingRatePct": 0,
         "openInterestUsd": 0,
-        "volumeSpike15m": 0.82,
+        "volumeSpike15m": 3.92,
         "venuesActive": {
           "bybit": false,
           "binance": true,
           "hyperliquid": true,
-          "hlFundingRate": -0.0000172322,
-          "hlOpenInterestUsd": 12621115.417708
+          "hlFundingRate": -0.0000050348,
+          "hlOpenInterestUsd": 4255151.632104
         }
       },
-      "candidateSetup": {
-        "direction": "LONG",
-        "setupCode": "LIQUIDITY_SWEEP_RECLAIM",
-        "setupName": "Range Low Demand Reaction (Long)",
-        "entryLow": 0.5612,
-        "entryHigh": 0.5623,
-        "stopLoss": 0.55726,
-        "tp1": 0.57237,
-        "tp2": 0.59012,
-        "rr": 5.52,
-        "stopDistancePct": 0.9,
-        "zoneTaps": 0,
-        "confidenceScore": 75,
-        "confluences": [
-          "Whale Bid Wall $136,396 (10.3x)"
-        ]
-      },
+      "candidateSetup": null,
       "gate": {
-        "approved": true,
-        "status": "APPROVED_TRIGGER",
+        "approved": false,
+        "status": "WAIT_NO_TRIGGER",
         "reasons": [
-          "Semua kriteria Trigger, Invalidation ketat, R:R, & Likuiditas @eliz883 terpenuhi."
+          "Belum ada Trigger Sweep/Flip/Fib 0.75 terkonfirmasi. @eliz883: Jangan menebak pasar, tunggu harga menjemput level."
         ],
-        "positionSizing": {
-          "baseEquityUsdt": 1000,
-          "riskAmountUsdt": 10,
-          "notionalSizeUsdt": 1111.11,
-          "suggestedIsolatedLeverage": "3x",
-          "executionPlan": "Entry 0.5612 - 0.5623 | SL 0.55726 (-0.9%) | TP1 0.57237 (Close 60%, geser SL ke Break-Even) | TP2 0.59012"
+        "positionSizing": null
+      }
+    },
+    {
+      "symbol": "SUI",
+      "pair": "SUIUSDT",
+      "category": "ALT",
+      "price": 0.5467,
+      "timestamp": "2026-12-28T07:27:25.940Z",
+      "structure": {
+        "range1hHigh": 0.5818,
+        "range1hLow": 0.5512,
+        "relativePosition": 0.098,
+        "inNoTradeMidRange": false,
+        "mondayHigh": 0.5677,
+        "mondayLow": 0.5453,
+        "fib075": 0.55885,
+        "fib0786": 0.55775,
+        "ema20_1h": 0.56331,
+        "ema50_1h": 0.56897,
+        "supportTaps": 0,
+        "resistanceTaps": 3
+      },
+      "liquidity": {
+        "primaryExchange": "BINANCE",
+        "bidWall": {
+          "price": 0.5436,
+          "usd": 140209,
+          "strength": 11.1
+        },
+        "askWall": {
+          "price": 0.5498,
+          "usd": 132606,
+          "strength": 11.5
+        },
+        "imbalanceRatio": 1.08,
+        "fundingRatePct": 0,
+        "openInterestUsd": 0,
+        "volumeSpike15m": 4.64,
+        "venuesActive": {
+          "bybit": false,
+          "binance": true,
+          "hyperliquid": true,
+          "hlFundingRate": -0.0000106587,
+          "hlOpenInterestUsd": 11743233.07883
         }
       },
-      "aiReview": {
-        "mode": "DETERMINISTIC_QUANT_ONLY",
-        "aiVerdict": "EXECUTE",
-        "confidence": 75,
-        "tacticalNote": "Tervalidasi otomatis oleh aturan kuantitatif @eliz883 (Sweep/Fib/EMA + Orderbook Wall + Strict Gate). Set GEMINI_API_KEY di GitHub Secrets untuk narasi AI tambahan."
+      "candidateSetup": null,
+      "gate": {
+        "approved": false,
+        "status": "WAIT_NO_TRIGGER",
+        "reasons": [
+          "Belum ada Trigger Sweep/Flip/Fib 0.75 terkonfirmasi. @eliz883: Jangan menebak pasar, tunggu harga menjemput level."
+        ],
+        "positionSizing": null
       }
     }
   ]

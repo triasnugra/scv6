@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2027-01-02T03:07:52.807Z",
+  "updatedAt": "2027-01-02T10:24:06.962Z",
   "logs": [
     {
-      "timestamp": "2027-01-02T03:07:52.803Z",
+      "timestamp": "2027-01-02T10:24:06.959Z",
       "symbol": "BTC",
-      "price": 47227.54,
+      "price": 47206.63,
       "setup": "LIQUIDITY_SWEEP_RECLAIM",
       "direction": "LONG",
       "status": "REJECTED_BY_GATE",
@@ -13,20 +13,20 @@
       ]
     },
     {
-      "timestamp": "2027-01-02T03:07:52.803Z",
+      "timestamp": "2027-01-02T10:24:06.959Z",
       "symbol": "ETH",
-      "price": 1544.17,
+      "price": 1527.87,
       "setup": "LIQUIDITY_SWEEP_RECLAIM",
       "direction": "LONG",
       "status": "REJECTED_BY_GATE",
       "reasons": [
-        "STOP TOO TIGHT: Jarak SL 0.16% terlalu rapat (< 0.25%), rawan terkena noise & fee bursa."
+        "STOP TOO TIGHT: Jarak SL 0.18% terlalu rapat (< 0.25%), rawan terkena noise & fee bursa."
       ]
     },
     {
-      "timestamp": "2027-01-02T03:07:52.803Z",
+      "timestamp": "2027-01-02T10:24:06.959Z",
       "symbol": "SOL",
-      "price": 57.96,
+      "price": 57.65,
       "setup": "LIQUIDITY_SWEEP_RECLAIM",
       "direction": "LONG",
       "status": "APPROVED_TRIGGER",
@@ -35,9 +35,9 @@
       ]
     },
     {
-      "timestamp": "2027-01-02T03:07:52.804Z",
+      "timestamp": "2027-01-02T10:24:06.960Z",
       "symbol": "PEPE",
-      "price": 0.00000346,
+      "price": 0.00000344,
       "setup": "LIQUIDITY_SWEEP_RECLAIM",
       "direction": "LONG",
       "status": "APPROVED_TRIGGER",
@@ -46,9 +46,9 @@
       ]
     },
     {
-      "timestamp": "2027-01-02T03:07:52.804Z",
+      "timestamp": "2027-01-02T10:24:06.960Z",
       "symbol": "INJ",
-      "price": 4.696,
+      "price": 4.566,
       "setup": "LIQUIDITY_SWEEP_RECLAIM",
       "direction": "LONG",
       "status": "APPROVED_TRIGGER",
@@ -57,9 +57,9 @@
       ]
     },
     {
-      "timestamp": "2027-01-02T03:07:52.804Z",
+      "timestamp": "2027-01-02T10:24:06.960Z",
       "symbol": "LTC",
-      "price": 38.69,
+      "price": 38.4,
       "setup": "LIQUIDITY_SWEEP_RECLAIM",
       "direction": "LONG",
       "status": "APPROVED_TRIGGER",
@@ -68,9 +68,9 @@
       ]
     },
     {
-      "timestamp": "2027-01-02T03:07:52.804Z",
+      "timestamp": "2027-01-02T10:24:06.960Z",
       "symbol": "TRB",
-      "price": 11.65,
+      "price": 11.61,
       "setup": "LIQUIDITY_SWEEP_RECLAIM",
       "direction": "LONG",
       "status": "APPROVED_TRIGGER",
@@ -79,9 +79,9 @@
       ]
     },
     {
-      "timestamp": "2027-01-02T03:07:52.805Z",
+      "timestamp": "2027-01-02T10:24:06.960Z",
       "symbol": "HBAR",
-      "price": 0.04181,
+      "price": 0.0413,
       "setup": "LIQUIDITY_SWEEP_RECLAIM",
       "direction": "LONG",
       "status": "APPROVED_TRIGGER",
@@ -90,9 +90,9 @@
       ]
     },
     {
-      "timestamp": "2027-01-02T03:07:52.805Z",
+      "timestamp": "2027-01-02T10:24:06.960Z",
       "symbol": "ARB",
-      "price": 0.0881,
+      "price": 0.0878,
       "setup": "LIQUIDITY_SWEEP_RECLAIM",
       "direction": "LONG",
       "status": "APPROVED_TRIGGER",
@@ -101,9 +101,9 @@
       ]
     },
     {
-      "timestamp": "2027-01-02T03:07:52.805Z",
+      "timestamp": "2027-01-02T10:24:06.961Z",
       "symbol": "SUI",
-      "price": 0.5286,
+      "price": 0.5218,
       "setup": "LIQUIDITY_SWEEP_RECLAIM",
       "direction": "LONG",
       "status": "APPROVED_TRIGGER",
